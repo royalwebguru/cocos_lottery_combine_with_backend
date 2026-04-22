@@ -1,0 +1,168 @@
+4-20-2026 23:26:57-log: Cannot access game frame or container.
+4-20-2026 23:26:58-debug: asset-db:require-engine-code (2874ms)
+4-20-2026 23:26:59-log: [box2d]:box2d wasm lib loaded.
+4-20-2026 23:26:59-log: meshopt wasm decoder initialized
+4-20-2026 23:26:59-log: [bullet]:bullet wasm lib loaded.
+4-20-2026 23:26:59-log: Cocos Creator v3.8.8
+4-20-2026 23:26:59-log: Forward render pipeline initialized.
+4-20-2026 23:26:59-log: Using legacy pipeline
+4-20-2026 23:26:59-debug: [Assets Memory track]: asset-db:worker-init: initEngine start:31.91MB, end 79.28MB, increase: 47.37MB
+4-20-2026 23:27:02-debug: [Assets Memory track]: asset-db:worker-init: initPlugin start:79.32MB, end 274.58MB, increase: 195.26MB
+4-20-2026 23:27:02-debug: asset-db:worker-init: initPlugin (3235ms)
+4-20-2026 23:27:02-debug: [Assets Memory track]: asset-db:worker-init start:31.90MB, end 274.69MB, increase: 242.78MB
+4-20-2026 23:27:02-debug: Run asset db hook programming:beforePreStart success!
+4-20-2026 23:27:02-debug: Run asset db hook programming:beforePreStart ...
+4-20-2026 23:27:02-debug: Run asset db hook engine-extends:beforePreStart ...
+4-20-2026 23:27:02-debug: Run asset db hook engine-extends:beforePreStart success!
+4-20-2026 23:27:03-debug: asset-db:worker-init (7060ms)
+4-20-2026 23:27:03-debug: asset-db-hook-programming-beforePreStart (502ms)
+4-20-2026 23:27:03-debug: asset-db-hook-engine-extends-beforePreStart (502ms)
+4-20-2026 23:27:04-debug: Preimport db internal success
+4-20-2026 23:27:04-debug: Preimport db assets success
+4-20-2026 23:27:04-debug: Run asset db hook programming:afterPreStart ...
+4-20-2026 23:27:04-debug: starting packer-driver...
+4-20-2026 23:27:05-debug: initialize scripting environment...
+4-20-2026 23:27:05-debug: [[Executor]] prepare before lock
+4-20-2026 23:27:05-debug: Set detail map pack:///resolution-detail-map.json: {}
+4-20-2026 23:27:05-debug: Run asset db hook programming:afterPreStart success!
+4-20-2026 23:27:05-debug: [[Executor]] prepare after unlock
+4-20-2026 23:27:05-debug: Run asset db hook engine-extends:afterPreStart ...
+4-20-2026 23:27:05-debug: Run asset db hook engine-extends:afterPreStart success!
+4-20-2026 23:27:05-debug: Start up the 'internal' database...
+4-20-2026 23:27:07-debug: asset-db-hook-programming-afterPreStart (2147ms)
+4-20-2026 23:27:07-debug: asset-db:worker-effect-data-processing (1297ms)
+4-20-2026 23:27:07-debug: asset-db-hook-engine-extends-afterPreStart (1297ms)
+4-20-2026 23:27:07-debug: Run asset db hook engine-extends:afterStartDB ...
+4-20-2026 23:27:08-debug: recompile effect.bin success
+4-20-2026 23:27:08-debug: Run asset db hook engine-extends:afterStartDB success!
+4-20-2026 23:27:08-debug: Start up the 'assets' database...
+4-20-2026 23:27:08-debug: asset-db:worker-effect-data-processing (1256ms)
+4-20-2026 23:27:08-debug: asset-db-hook-engine-extends-afterStartDB (1257ms)
+4-20-2026 23:27:08-debug: Run asset db hook engine-extends:afterStartDB ...
+4-20-2026 23:27:08-debug: recompile effect.bin success
+4-20-2026 23:27:08-debug: Run asset db hook engine-extends:afterStartDB success!
+4-20-2026 23:27:08-debug: lazy register asset handler *
+4-20-2026 23:27:08-debug: lazy register asset handler directory
+4-20-2026 23:27:08-debug: lazy register asset handler text
+4-20-2026 23:27:08-debug: lazy register asset handler json
+4-20-2026 23:27:08-debug: lazy register asset handler spine-data
+4-20-2026 23:27:08-debug: lazy register asset handler dragonbones-atlas
+4-20-2026 23:27:08-debug: lazy register asset handler dragonbones
+4-20-2026 23:27:08-debug: lazy register asset handler terrain
+4-20-2026 23:27:08-debug: lazy register asset handler typescript
+4-20-2026 23:27:08-debug: lazy register asset handler scene
+4-20-2026 23:27:08-debug: lazy register asset handler javascript
+4-20-2026 23:27:08-debug: lazy register asset handler prefab
+4-20-2026 23:27:08-debug: lazy register asset handler sprite-frame
+4-20-2026 23:27:08-debug: lazy register asset handler tiled-map
+4-20-2026 23:27:08-debug: lazy register asset handler buffer
+4-20-2026 23:27:08-debug: lazy register asset handler sign-image
+4-20-2026 23:27:08-debug: lazy register asset handler alpha-image
+4-20-2026 23:27:08-debug: lazy register asset handler image
+4-20-2026 23:27:08-debug: lazy register asset handler texture
+4-20-2026 23:27:08-debug: lazy register asset handler texture-cube
+4-20-2026 23:27:08-debug: lazy register asset handler erp-texture-cube
+4-20-2026 23:27:08-debug: lazy register asset handler render-texture
+4-20-2026 23:27:08-debug: lazy register asset handler texture-cube-face
+4-20-2026 23:27:08-debug: lazy register asset handler rt-sprite-frame
+4-20-2026 23:27:08-debug: lazy register asset handler gltf
+4-20-2026 23:27:08-debug: lazy register asset handler gltf-mesh
+4-20-2026 23:27:08-debug: lazy register asset handler gltf-animation
+4-20-2026 23:27:08-debug: lazy register asset handler gltf-skeleton
+4-20-2026 23:27:08-debug: lazy register asset handler gltf-material
+4-20-2026 23:27:08-debug: lazy register asset handler gltf-scene
+4-20-2026 23:27:08-debug: lazy register asset handler gltf-embeded-image
+4-20-2026 23:27:08-debug: lazy register asset handler fbx
+4-20-2026 23:27:08-debug: lazy register asset handler material
+4-20-2026 23:27:08-debug: lazy register asset handler effect
+4-20-2026 23:27:08-debug: lazy register asset handler audio-clip
+4-20-2026 23:27:08-debug: lazy register asset handler physics-material
+4-20-2026 23:27:08-debug: lazy register asset handler effect-header
+4-20-2026 23:27:08-debug: lazy register asset handler animation-graph
+4-20-2026 23:27:08-debug: lazy register asset handler animation-clip
+4-20-2026 23:27:08-debug: lazy register asset handler animation-mask
+4-20-2026 23:27:08-debug: lazy register asset handler animation-graph-variant
+4-20-2026 23:27:08-debug: lazy register asset handler ttf-font
+4-20-2026 23:27:08-debug: lazy register asset handler bitmap-font
+4-20-2026 23:27:08-debug: lazy register asset handler sprite-atlas
+4-20-2026 23:27:08-debug: lazy register asset handler particle
+4-20-2026 23:27:08-debug: lazy register asset handler auto-atlas
+4-20-2026 23:27:08-debug: lazy register asset handler label-atlas
+4-20-2026 23:27:08-debug: lazy register asset handler render-pipeline
+4-20-2026 23:27:08-debug: lazy register asset handler render-stage
+4-20-2026 23:27:08-debug: lazy register asset handler render-flow
+4-20-2026 23:27:08-debug: lazy register asset handler instantiation-material
+4-20-2026 23:27:08-debug: lazy register asset handler instantiation-mesh
+4-20-2026 23:27:08-debug: lazy register asset handler instantiation-skeleton
+4-20-2026 23:27:08-debug: lazy register asset handler instantiation-animation
+4-20-2026 23:27:08-debug: lazy register asset handler video-clip
+4-20-2026 23:27:09-debug: asset-db:worker-effect-data-processing (443ms)
+4-20-2026 23:27:09-debug: asset-db-hook-engine-extends-afterStartDB (443ms)
+4-20-2026 23:27:09-debug: asset-db:start-database (6557ms)
+4-20-2026 23:27:09-debug: asset-db:ready (20297ms)
+4-20-2026 23:27:09-debug: init worker message success
+4-20-2026 23:27:09-debug: programming:execute-script (3ms)
+4-20-2026 23:27:09-debug: [Build Memory track]: builder:worker-init start:224.67MB, end 233.48MB, increase: 8.81MB
+4-20-2026 23:27:09-debug: builder:worker-init (633ms)
+4-20-2026 23:27:37-debug: refresh db internal success
+4-20-2026 23:27:37-debug: refresh db assets success
+4-20-2026 23:27:37-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:27:37-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:27:37-debug: asset-db:refresh-all-database (153ms)
+4-20-2026 23:27:37-debug: asset-db:worker-effect-data-processing (3ms)
+4-20-2026 23:27:37-debug: asset-db-hook-engine-extends-afterRefresh (4ms)
+4-20-2026 23:27:51-debug: refresh db internal success
+4-20-2026 23:27:51-debug: refresh db assets success
+4-20-2026 23:27:51-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:27:51-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:27:51-debug: asset-db:refresh-all-database (134ms)
+4-20-2026 23:27:51-debug: asset-db:worker-effect-data-processing (2ms)
+4-20-2026 23:27:51-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-20-2026 23:28:49-debug: refresh db internal success
+4-20-2026 23:28:49-debug: refresh db assets success
+4-20-2026 23:28:49-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:28:49-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:28:49-debug: asset-db:refresh-all-database (140ms)
+4-20-2026 23:28:49-debug: asset-db:worker-effect-data-processing (2ms)
+4-20-2026 23:28:49-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-20-2026 23:29:03-debug: refresh db internal success
+4-20-2026 23:29:03-debug: refresh db assets success
+4-20-2026 23:29:03-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:29:03-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:29:03-debug: asset-db:refresh-all-database (120ms)
+4-20-2026 23:29:03-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-20-2026 23:29:52-debug: refresh db internal success
+4-20-2026 23:29:52-debug: refresh db assets success
+4-20-2026 23:29:52-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:29:52-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:29:52-debug: asset-db:refresh-all-database (137ms)
+4-20-2026 23:29:52-debug: asset-db:worker-effect-data-processing (2ms)
+4-20-2026 23:29:52-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-20-2026 23:30:00-debug: refresh db internal success
+4-20-2026 23:30:00-debug: refresh db assets success
+4-20-2026 23:30:00-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:30:00-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:30:00-debug: asset-db:refresh-all-database (122ms)
+4-20-2026 23:30:00-debug: asset-db:worker-effect-data-processing (2ms)
+4-20-2026 23:30:00-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-20-2026 23:30:15-debug: refresh db internal success
+4-20-2026 23:30:15-debug: refresh db assets success
+4-20-2026 23:30:15-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:30:15-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:30:15-debug: asset-db:refresh-all-database (119ms)
+4-20-2026 23:30:15-debug: asset-db:worker-effect-data-processing (2ms)
+4-20-2026 23:30:15-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-20-2026 23:30:19-debug: refresh db internal success
+4-20-2026 23:30:19-debug: refresh db assets success
+4-20-2026 23:30:19-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:30:19-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:30:19-debug: asset-db:refresh-all-database (103ms)
+4-20-2026 23:30:19-debug: asset-db:worker-effect-data-processing (2ms)
+4-20-2026 23:30:19-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-20-2026 23:31:44-debug: refresh db internal success
+4-20-2026 23:31:44-debug: refresh db assets success
+4-20-2026 23:31:44-debug: Run asset db hook engine-extends:afterRefresh ...
+4-20-2026 23:31:44-debug: Run asset db hook engine-extends:afterRefresh success!
+4-20-2026 23:31:44-debug: asset-db:refresh-all-database (142ms)
+4-20-2026 23:31:44-debug: asset-db:worker-effect-data-processing (3ms)
+4-20-2026 23:31:44-debug: asset-db-hook-engine-extends-afterRefresh (3ms)

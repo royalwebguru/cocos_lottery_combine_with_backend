@@ -1,0 +1,553 @@
+4-8-2026 02:55:05-log: Cannot access game frame or container.
+4-8-2026 02:55:08-debug: asset-db:require-engine-code (3739ms)
+4-8-2026 02:55:08-log: meshopt wasm decoder initialized
+4-8-2026 02:55:08-log: [box2d]:box2d wasm lib loaded.
+4-8-2026 02:55:08-log: [bullet]:bullet wasm lib loaded.
+4-8-2026 02:55:08-log: Cocos Creator v3.8.8
+4-8-2026 02:55:08-log: Using legacy pipeline
+4-8-2026 02:55:08-log: Forward render pipeline initialized.
+4-8-2026 02:55:08-debug: [Assets Memory track]: asset-db:worker-init: initEngine start:27.16MB, end 79.09MB, increase: 51.93MB
+4-8-2026 02:55:11-debug: [Assets Memory track]: asset-db:worker-init: initPlugin start:79.13MB, end 221.43MB, increase: 142.30MB
+4-8-2026 02:55:11-debug: asset-db:worker-init: initPlugin (3324ms)
+4-8-2026 02:55:11-debug: [Assets Memory track]: asset-db:worker-init start:27.15MB, end 221.43MB, increase: 194.28MB
+4-8-2026 02:55:11-debug: Run asset db hook engine-extends:beforePreStart success!
+4-8-2026 02:55:11-debug: Run asset db hook programming:beforePreStart success!
+4-8-2026 02:55:11-debug: Run asset db hook programming:beforePreStart ...
+4-8-2026 02:55:11-debug: Run asset db hook engine-extends:beforePreStart ...
+4-8-2026 02:55:15-debug: asset-db:worker-init (10862ms)
+4-8-2026 02:55:15-debug: asset-db-hook-programming-beforePreStart (3253ms)
+4-8-2026 02:55:15-debug: asset-db-hook-engine-extends-beforePreStart (3253ms)
+4-8-2026 02:55:16-debug: Preimport db internal success
+4-8-2026 02:55:16-debug: Preimport db assets success
+4-8-2026 02:55:16-debug: Run asset db hook programming:afterPreStart ...
+4-8-2026 02:55:16-debug: starting packer-driver...
+4-8-2026 02:55:19-debug: initialize scripting environment...
+4-8-2026 02:55:19-debug: [[Executor]] prepare before lock
+4-8-2026 02:55:19-debug: Set detail map pack:///resolution-detail-map.json: {}
+4-8-2026 02:55:19-debug: [[Executor]] prepare after unlock
+4-8-2026 02:55:19-debug: Run asset db hook programming:afterPreStart success!
+4-8-2026 02:55:19-debug: Run asset db hook engine-extends:afterPreStart ...
+4-8-2026 02:55:19-debug: Run asset db hook engine-extends:afterPreStart success!
+4-8-2026 02:55:19-debug: Start up the 'internal' database...
+4-8-2026 02:55:21-debug: asset-db-hook-programming-afterPreStart (5141ms)
+4-8-2026 02:55:21-debug: asset-db:worker-effect-data-processing (2562ms)
+4-8-2026 02:55:21-debug: asset-db-hook-engine-extends-afterPreStart (2563ms)
+4-8-2026 02:55:21-debug: Run asset db hook engine-extends:afterStartDB ...
+4-8-2026 02:55:25-debug: recompile effect.bin success
+4-8-2026 02:55:25-debug: Run asset db hook engine-extends:afterStartDB success!
+4-8-2026 02:55:25-debug: Start up the 'assets' database...
+4-8-2026 02:55:25-debug: asset-db:worker-effect-data-processing (4080ms)
+4-8-2026 02:55:25-debug: asset-db-hook-engine-extends-afterStartDB (4081ms)
+4-8-2026 02:55:25-debug: Run asset db hook engine-extends:afterStartDB ...
+4-8-2026 02:55:26-debug: Run asset db hook engine-extends:afterStartDB success!
+4-8-2026 02:55:26-debug: recompile effect.bin success
+4-8-2026 02:55:26-debug: lazy register asset handler *
+4-8-2026 02:55:26-debug: lazy register asset handler text
+4-8-2026 02:55:26-debug: lazy register asset handler directory
+4-8-2026 02:55:26-debug: lazy register asset handler json
+4-8-2026 02:55:26-debug: lazy register asset handler spine-data
+4-8-2026 02:55:26-debug: lazy register asset handler dragonbones-atlas
+4-8-2026 02:55:26-debug: lazy register asset handler terrain
+4-8-2026 02:55:26-debug: lazy register asset handler dragonbones
+4-8-2026 02:55:26-debug: lazy register asset handler javascript
+4-8-2026 02:55:26-debug: lazy register asset handler typescript
+4-8-2026 02:55:26-debug: lazy register asset handler scene
+4-8-2026 02:55:26-debug: lazy register asset handler prefab
+4-8-2026 02:55:26-debug: lazy register asset handler sprite-frame
+4-8-2026 02:55:26-debug: lazy register asset handler tiled-map
+4-8-2026 02:55:26-debug: lazy register asset handler buffer
+4-8-2026 02:55:26-debug: lazy register asset handler image
+4-8-2026 02:55:26-debug: lazy register asset handler sign-image
+4-8-2026 02:55:26-debug: lazy register asset handler alpha-image
+4-8-2026 02:55:26-debug: lazy register asset handler texture
+4-8-2026 02:55:26-debug: lazy register asset handler texture-cube
+4-8-2026 02:55:26-debug: lazy register asset handler erp-texture-cube
+4-8-2026 02:55:26-debug: lazy register asset handler render-texture
+4-8-2026 02:55:26-debug: lazy register asset handler texture-cube-face
+4-8-2026 02:55:26-debug: lazy register asset handler gltf-mesh
+4-8-2026 02:55:26-debug: lazy register asset handler rt-sprite-frame
+4-8-2026 02:55:26-debug: lazy register asset handler gltf-animation
+4-8-2026 02:55:26-debug: lazy register asset handler gltf
+4-8-2026 02:55:26-debug: lazy register asset handler gltf-skeleton
+4-8-2026 02:55:26-debug: lazy register asset handler gltf-material
+4-8-2026 02:55:26-debug: lazy register asset handler gltf-scene
+4-8-2026 02:55:26-debug: lazy register asset handler gltf-embeded-image
+4-8-2026 02:55:26-debug: lazy register asset handler fbx
+4-8-2026 02:55:26-debug: lazy register asset handler material
+4-8-2026 02:55:26-debug: lazy register asset handler physics-material
+4-8-2026 02:55:26-debug: lazy register asset handler effect
+4-8-2026 02:55:26-debug: lazy register asset handler effect-header
+4-8-2026 02:55:26-debug: lazy register asset handler audio-clip
+4-8-2026 02:55:26-debug: lazy register asset handler animation-clip
+4-8-2026 02:55:26-debug: lazy register asset handler animation-graph
+4-8-2026 02:55:26-debug: lazy register asset handler animation-graph-variant
+4-8-2026 02:55:26-debug: lazy register asset handler animation-mask
+4-8-2026 02:55:26-debug: lazy register asset handler ttf-font
+4-8-2026 02:55:26-debug: lazy register asset handler bitmap-font
+4-8-2026 02:55:26-debug: lazy register asset handler particle
+4-8-2026 02:55:26-debug: lazy register asset handler sprite-atlas
+4-8-2026 02:55:26-debug: lazy register asset handler label-atlas
+4-8-2026 02:55:26-debug: lazy register asset handler auto-atlas
+4-8-2026 02:55:26-debug: lazy register asset handler render-pipeline
+4-8-2026 02:55:26-debug: lazy register asset handler render-stage
+4-8-2026 02:55:26-debug: lazy register asset handler render-flow
+4-8-2026 02:55:26-debug: lazy register asset handler instantiation-material
+4-8-2026 02:55:26-debug: lazy register asset handler instantiation-mesh
+4-8-2026 02:55:26-debug: lazy register asset handler instantiation-skeleton
+4-8-2026 02:55:26-debug: lazy register asset handler video-clip
+4-8-2026 02:55:26-debug: lazy register asset handler instantiation-animation
+4-8-2026 02:55:26-debug: asset-db:worker-effect-data-processing (428ms)
+4-8-2026 02:55:26-debug: asset-db-hook-engine-extends-afterStartDB (428ms)
+4-8-2026 02:55:26-debug: asset-db:ready (30489ms)
+4-8-2026 02:55:26-debug: asset-db:start-database (14577ms)
+4-8-2026 02:55:26-debug: init worker message success
+4-8-2026 02:55:27-debug: programming:execute-script (3ms)
+4-8-2026 02:55:27-debug: [Build Memory track]: builder:worker-init start:224.61MB, end 233.62MB, increase: 9.02MB
+4-8-2026 02:55:27-debug: builder:worker-init (1036ms)
+4-8-2026 03:09:48-debug: refresh db internal success
+4-8-2026 03:09:48-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 03:09:48-debug: refresh db assets success
+4-8-2026 03:09:48-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 03:09:48-debug: asset-db:refresh-all-database (158ms)
+4-8-2026 03:09:48-debug: asset-db:worker-effect-data-processing (18ms)
+4-8-2026 03:09:48-debug: asset-db-hook-engine-extends-afterRefresh (18ms)
+4-8-2026 03:10:01-debug: Query all assets info in project
+4-8-2026 03:10:01-debug: init custom config: keepNodeUuid: false, useCache: true
+4-8-2026 03:10:01-debug: Skip compress image, progress: 0%
+4-8-2026 03:10:01-debug: Init all bundles start..., progress: 0%
+4-8-2026 03:10:01-debug: Num of bundles: 2..., progress: 0%
+4-8-2026 03:10:01-debug: Query asset bundle start, progress: 0%
+4-8-2026 03:10:01-debug: // ---- build task Query asset bundle ----
+4-8-2026 03:10:01-debug: Init bundle root assets start..., progress: 0%
+4-8-2026 03:10:01-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+4-8-2026 03:10:01-debug:   Number of all scenes: 2
+4-8-2026 03:10:01-debug:   Number of all scripts: 16
+4-8-2026 03:10:01-debug:   Number of other assets: 341
+4-8-2026 03:10:01-debug: Init bundle root assets success..., progress: 0%
+4-8-2026 03:10:01-debug: // ---- build task Query asset bundle ---- (9ms)
+4-8-2026 03:10:02-debug: [Build Memory track]: Query asset bundle start:222.83MB, end 222.68MB, increase: -158.32KB
+4-8-2026 03:10:02-debug: Query asset bundle start, progress: 5%
+4-8-2026 03:10:02-log: run build task Query asset bundle success in 9 ms√, progress: 5%
+4-8-2026 03:10:02-debug: // ---- build task Query asset bundle ----
+4-8-2026 03:10:02-debug: // ---- build task Query asset bundle ---- (5ms)
+4-8-2026 03:10:02-log: run build task Query asset bundle success in 5 ms√, progress: 10%
+4-8-2026 03:10:02-debug: [Build Memory track]: Query asset bundle start:222.72MB, end 222.83MB, increase: 117.98KB
+4-8-2026 03:10:02-debug: Sort some build options to settings.json start, progress: 10%
+4-8-2026 03:10:02-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 03:10:02-debug: // ---- build task Sort some build options to settings.json ---- (2ms)
+4-8-2026 03:10:02-log: run build task Sort some build options to settings.json success in 2 ms√, progress: 12%
+4-8-2026 03:10:02-debug: [Build Memory track]: Sort some build options to settings.json start:222.87MB, end 222.91MB, increase: 34.04KB
+4-8-2026 03:10:02-debug: Fill script data to settings start, progress: 12%
+4-8-2026 03:10:02-debug: // ---- build task Fill script data to settings ----
+4-8-2026 03:10:02-debug: // ---- build task Fill script data to settings ---- (2ms)
+4-8-2026 03:10:02-log: run build task Fill script data to settings success in 2 ms√, progress: 13%
+4-8-2026 03:10:02-debug: [Build Memory track]: Fill script data to settings start:222.95MB, end 222.99MB, increase: 34.62KB
+4-8-2026 03:10:02-debug: Sort some build options to settings.json start, progress: 13%
+4-8-2026 03:10:02-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 03:10:02-debug: // ---- build task Sort some build options to settings.json ---- (220ms)
+4-8-2026 03:10:02-log: run build task Sort some build options to settings.json success in 220 ms√, progress: 15%
+4-8-2026 03:10:02-debug: [Build Memory track]: Sort some build options to settings.json start:223.03MB, end 222.50MB, increase: -539.61KB
+4-8-2026 03:10:33-debug: refresh db internal success
+4-8-2026 03:10:33-debug: refresh db assets success
+4-8-2026 03:10:33-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 03:10:33-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 03:10:33-debug: asset-db:refresh-all-database (123ms)
+4-8-2026 03:10:33-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 03:10:33-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+4-8-2026 03:10:51-debug: Query all assets info in project
+4-8-2026 03:10:51-debug: init custom config: keepNodeUuid: false, useCache: true
+4-8-2026 03:10:51-debug: Skip compress image, progress: 0%
+4-8-2026 03:10:51-debug: Init all bundles start..., progress: 0%
+4-8-2026 03:10:51-debug: Num of bundles: 2..., progress: 0%
+4-8-2026 03:10:51-debug: Query asset bundle start, progress: 0%
+4-8-2026 03:10:51-debug: // ---- build task Query asset bundle ----
+4-8-2026 03:10:51-debug: Init bundle root assets start..., progress: 0%
+4-8-2026 03:10:51-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+4-8-2026 03:10:51-debug:   Number of all scenes: 2
+4-8-2026 03:10:51-debug:   Number of all scripts: 16
+4-8-2026 03:10:51-debug:   Number of other assets: 341
+4-8-2026 03:10:51-debug: Init bundle root assets success..., progress: 0%
+4-8-2026 03:10:51-log: run build task Query asset bundle success in 9 ms√, progress: 5%
+4-8-2026 03:10:51-debug: [Build Memory track]: Query asset bundle start:224.27MB, end 224.01MB, increase: -266.62KB
+4-8-2026 03:10:51-debug: // ---- build task Query asset bundle ---- (9ms)
+4-8-2026 03:10:51-debug: Query asset bundle start, progress: 5%
+4-8-2026 03:10:51-debug: // ---- build task Query asset bundle ----
+4-8-2026 03:10:51-debug: // ---- build task Query asset bundle ---- (4ms)
+4-8-2026 03:10:51-log: run build task Query asset bundle success in 4 ms√, progress: 10%
+4-8-2026 03:10:51-debug: [Build Memory track]: Query asset bundle start:224.05MB, end 224.16MB, increase: 115.97KB
+4-8-2026 03:10:51-debug: Sort some build options to settings.json start, progress: 10%
+4-8-2026 03:10:51-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 03:10:51-log: run build task Sort some build options to settings.json success in 2 ms√, progress: 12%
+4-8-2026 03:10:51-debug: [Build Memory track]: Sort some build options to settings.json start:224.21MB, end 224.24MB, increase: 34.40KB
+4-8-2026 03:10:51-debug: // ---- build task Sort some build options to settings.json ---- (2ms)
+4-8-2026 03:10:51-debug: Fill script data to settings start, progress: 12%
+4-8-2026 03:10:51-debug: // ---- build task Fill script data to settings ----
+4-8-2026 03:10:51-debug: // ---- build task Fill script data to settings ---- (4ms)
+4-8-2026 03:10:51-log: run build task Fill script data to settings success in 4 ms√, progress: 13%
+4-8-2026 03:10:51-debug: [Build Memory track]: Fill script data to settings start:224.29MB, end 224.32MB, increase: 37.73KB
+4-8-2026 03:10:51-debug: Sort some build options to settings.json start, progress: 13%
+4-8-2026 03:10:51-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 03:10:51-debug: // ---- build task Sort some build options to settings.json ---- (5ms)
+4-8-2026 03:10:51-log: run build task Sort some build options to settings.json success in 5 ms√, progress: 15%
+4-8-2026 03:10:51-debug: [Build Memory track]: Sort some build options to settings.json start:224.36MB, end 224.49MB, increase: 134.73KB
+4-8-2026 03:11:25-debug: refresh db internal success
+4-8-2026 03:11:25-debug: refresh db assets success
+4-8-2026 03:11:25-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 03:11:25-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 03:11:25-debug: asset-db:refresh-all-database (120ms)
+4-8-2026 03:11:25-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 03:11:25-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 03:12:27-debug: refresh db internal success
+4-8-2026 03:12:27-debug: refresh db assets success
+4-8-2026 03:12:27-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 03:12:27-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 03:12:27-debug: asset-db:refresh-all-database (118ms)
+4-8-2026 03:12:27-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 03:12:27-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 03:12:31-debug: Query all assets info in project
+4-8-2026 03:12:31-debug: init custom config: keepNodeUuid: false, useCache: true
+4-8-2026 03:12:31-debug: Skip compress image, progress: 0%
+4-8-2026 03:12:31-debug: Init all bundles start..., progress: 0%
+4-8-2026 03:12:31-debug: Num of bundles: 2..., progress: 0%
+4-8-2026 03:12:31-debug: Query asset bundle start, progress: 0%
+4-8-2026 03:12:31-debug: // ---- build task Query asset bundle ----
+4-8-2026 03:12:31-debug: Init bundle root assets start..., progress: 0%
+4-8-2026 03:12:31-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+4-8-2026 03:12:31-debug:   Number of all scenes: 2
+4-8-2026 03:12:31-debug:   Number of all scripts: 16
+4-8-2026 03:12:31-debug:   Number of other assets: 341
+4-8-2026 03:12:31-debug: Init bundle root assets success..., progress: 0%
+4-8-2026 03:12:31-debug: // ---- build task Query asset bundle ---- (7ms)
+4-8-2026 03:12:31-log: run build task Query asset bundle success in 7 ms√, progress: 5%
+4-8-2026 03:12:31-debug: Query asset bundle start, progress: 5%
+4-8-2026 03:12:31-debug: [Build Memory track]: Query asset bundle start:227.38MB, end 227.19MB, increase: -189.50KB
+4-8-2026 03:12:31-debug: // ---- build task Query asset bundle ----
+4-8-2026 03:12:31-debug: // ---- build task Query asset bundle ---- (5ms)
+4-8-2026 03:12:31-log: run build task Query asset bundle success in 5 ms√, progress: 10%
+4-8-2026 03:12:31-debug: [Build Memory track]: Query asset bundle start:227.23MB, end 227.34MB, increase: 115.73KB
+4-8-2026 03:12:31-debug: Sort some build options to settings.json start, progress: 10%
+4-8-2026 03:12:31-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 03:12:31-log: run build task Sort some build options to settings.json success in 1 ms√, progress: 12%
+4-8-2026 03:12:31-debug: // ---- build task Sort some build options to settings.json ---- (1ms)
+4-8-2026 03:12:31-debug: [Build Memory track]: Sort some build options to settings.json start:227.38MB, end 226.67MB, increase: -727.25KB
+4-8-2026 03:12:31-debug: Fill script data to settings start, progress: 12%
+4-8-2026 03:12:31-debug: // ---- build task Fill script data to settings ----
+4-8-2026 03:12:31-log: run build task Fill script data to settings success in 4 ms√, progress: 13%
+4-8-2026 03:12:31-debug: [Build Memory track]: Fill script data to settings start:226.71MB, end 226.74MB, increase: 33.64KB
+4-8-2026 03:12:31-debug: Sort some build options to settings.json start, progress: 13%
+4-8-2026 03:12:31-debug: // ---- build task Fill script data to settings ---- (4ms)
+4-8-2026 03:12:31-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 03:12:31-debug: // ---- build task Sort some build options to settings.json ---- (5ms)
+4-8-2026 03:12:31-log: run build task Sort some build options to settings.json success in 5 ms√, progress: 15%
+4-8-2026 03:12:31-debug: [Build Memory track]: Sort some build options to settings.json start:226.78MB, end 226.92MB, increase: 138.37KB
+4-8-2026 04:33:41-debug: refresh db internal success
+4-8-2026 04:33:41-debug: refresh db assets success
+4-8-2026 04:33:41-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 04:33:41-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 04:33:41-debug: asset-db:refresh-all-database (128ms)
+4-8-2026 04:33:41-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 04:33:41-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+4-8-2026 04:53:02-debug: refresh db internal success
+4-8-2026 04:53:02-debug: refresh db assets success
+4-8-2026 04:53:02-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 04:53:02-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 04:53:02-debug: asset-db:refresh-all-database (189ms)
+4-8-2026 04:53:02-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 04:53:02-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 05:43:06-debug: refresh db internal success
+4-8-2026 05:43:06-debug: refresh db assets success
+4-8-2026 05:43:06-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 05:43:06-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 05:43:06-debug: asset-db:refresh-all-database (124ms)
+4-8-2026 05:43:35-debug: refresh db internal success
+4-8-2026 05:43:35-debug: refresh db assets success
+4-8-2026 05:43:35-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 05:43:35-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 05:43:35-debug: asset-db:refresh-all-database (120ms)
+4-8-2026 05:43:35-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 05:43:35-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 05:43:41-debug: refresh db internal success
+4-8-2026 05:43:41-debug: refresh db assets success
+4-8-2026 05:43:41-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 05:43:41-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 05:43:41-debug: asset-db:refresh-all-database (135ms)
+4-8-2026 05:43:41-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 05:43:41-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 05:43:42-debug: refresh db internal success
+4-8-2026 05:43:42-debug: refresh db assets success
+4-8-2026 05:43:42-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 05:43:42-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 05:43:42-debug: asset-db:refresh-all-database (137ms)
+4-8-2026 05:43:42-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 05:43:42-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:14:55-debug: refresh db internal success
+4-8-2026 06:14:55-debug: refresh db assets success
+4-8-2026 06:14:55-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:14:55-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:14:55-debug: asset-db:refresh-all-database (124ms)
+4-8-2026 06:14:55-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 06:14:55-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:15:48-debug: refresh db internal success
+4-8-2026 06:15:48-debug: refresh db assets success
+4-8-2026 06:15:48-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:15:48-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:15:48-debug: asset-db:refresh-all-database (124ms)
+4-8-2026 06:15:48-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 06:15:48-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 06:16:54-debug: refresh db internal success
+4-8-2026 06:16:54-debug: refresh db assets success
+4-8-2026 06:16:54-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:16:54-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:16:54-debug: asset-db:refresh-all-database (142ms)
+4-8-2026 06:16:54-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:16:54-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:17:02-debug: refresh db internal success
+4-8-2026 06:17:02-debug: refresh db assets success
+4-8-2026 06:17:02-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:17:02-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:17:02-debug: asset-db:refresh-all-database (114ms)
+4-8-2026 06:17:02-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:17:02-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:17:07-debug: refresh db internal success
+4-8-2026 06:17:07-debug: refresh db assets success
+4-8-2026 06:17:07-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:17:07-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:17:07-debug: asset-db:refresh-all-database (156ms)
+4-8-2026 06:17:07-debug: asset-db:worker-effect-data-processing (3ms)
+4-8-2026 06:17:07-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 06:18:53-debug: refresh db internal success
+4-8-2026 06:18:53-debug: refresh db assets success
+4-8-2026 06:18:53-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:18:53-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:18:53-debug: asset-db:refresh-all-database (116ms)
+4-8-2026 06:18:53-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:18:53-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+4-8-2026 06:19:09-debug: refresh db internal success
+4-8-2026 06:19:09-debug: refresh db assets success
+4-8-2026 06:19:09-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:19:09-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:19:09-debug: asset-db:refresh-all-database (127ms)
+4-8-2026 06:19:09-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 06:19:09-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 06:19:19-debug: refresh db internal success
+4-8-2026 06:19:19-debug: refresh db assets success
+4-8-2026 06:19:19-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:19:19-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:19:19-debug: asset-db:refresh-all-database (135ms)
+4-8-2026 06:19:19-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:19:19-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:21:00-debug: refresh db internal success
+4-8-2026 06:21:00-debug: refresh db assets success
+4-8-2026 06:21:00-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:21:00-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:21:00-debug: asset-db:refresh-all-database (122ms)
+4-8-2026 06:21:00-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:21:00-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:23:24-debug: refresh db internal success
+4-8-2026 06:23:24-debug: refresh db assets success
+4-8-2026 06:23:24-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:23:24-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:23:24-debug: asset-db:refresh-all-database (225ms)
+4-8-2026 06:23:24-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 06:23:24-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 06:23:46-debug: refresh db internal success
+4-8-2026 06:23:46-debug: %cImport%c: D:\cocos_projects\Lottery - ( combien with backend )\assets\scripts\BetPanel.tsbackground: #aaff85; color: #000;color: #000;
+4-8-2026 06:23:46-debug: refresh db assets success
+4-8-2026 06:23:46-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:23:46-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:23:46-debug: asset-db:refresh-all-database (125ms)
+4-8-2026 06:23:46-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:23:46-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 06:23:48-debug: Query all assets info in project
+4-8-2026 06:23:49-debug: init custom config: keepNodeUuid: false, useCache: true
+4-8-2026 06:23:49-debug: Skip compress image, progress: 0%
+4-8-2026 06:23:49-debug: Init all bundles start..., progress: 0%
+4-8-2026 06:23:49-debug: Num of bundles: 2..., progress: 0%
+4-8-2026 06:23:49-debug: Query asset bundle start, progress: 0%
+4-8-2026 06:23:49-debug: // ---- build task Query asset bundle ----
+4-8-2026 06:23:49-debug: Init bundle root assets start..., progress: 0%
+4-8-2026 06:23:49-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+4-8-2026 06:23:49-debug:   Number of all scenes: 2
+4-8-2026 06:23:49-debug:   Number of all scripts: 16
+4-8-2026 06:23:49-debug:   Number of other assets: 341
+4-8-2026 06:23:49-debug: Init bundle root assets success..., progress: 0%
+4-8-2026 06:23:49-log: run build task Query asset bundle success in 8 ms√, progress: 5%
+4-8-2026 06:23:49-debug: [Build Memory track]: Query asset bundle start:223.33MB, end 223.03MB, increase: -310.88KB
+4-8-2026 06:23:49-debug: // ---- build task Query asset bundle ---- (8ms)
+4-8-2026 06:23:49-debug: Query asset bundle start, progress: 5%
+4-8-2026 06:23:49-debug: // ---- build task Query asset bundle ----
+4-8-2026 06:23:49-debug: // ---- build task Query asset bundle ---- (4ms)
+4-8-2026 06:23:49-log: run build task Query asset bundle success in 4 ms√, progress: 10%
+4-8-2026 06:23:49-debug: [Build Memory track]: Query asset bundle start:223.07MB, end 223.18MB, increase: 118.43KB
+4-8-2026 06:23:49-debug: Sort some build options to settings.json start, progress: 10%
+4-8-2026 06:23:49-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 06:23:49-debug: // ---- build task Sort some build options to settings.json ---- (2ms)
+4-8-2026 06:23:49-debug: [Build Memory track]: Sort some build options to settings.json start:223.22MB, end 223.26MB, increase: 33.48KB
+4-8-2026 06:23:49-log: run build task Sort some build options to settings.json success in 2 ms√, progress: 12%
+4-8-2026 06:23:49-debug: // ---- build task Fill script data to settings ----
+4-8-2026 06:23:49-debug: Fill script data to settings start, progress: 12%
+4-8-2026 06:23:49-debug: // ---- build task Fill script data to settings ---- (3ms)
+4-8-2026 06:23:49-log: run build task Fill script data to settings success in 3 ms√, progress: 13%
+4-8-2026 06:23:49-debug: [Build Memory track]: Fill script data to settings start:223.29MB, end 223.33MB, increase: 33.08KB
+4-8-2026 06:23:49-debug: Sort some build options to settings.json start, progress: 13%
+4-8-2026 06:23:49-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 06:23:49-debug: // ---- build task Sort some build options to settings.json ---- (7ms)
+4-8-2026 06:23:49-log: run build task Sort some build options to settings.json success in 7 ms√, progress: 15%
+4-8-2026 06:23:49-debug: [Build Memory track]: Sort some build options to settings.json start:223.37MB, end 223.51MB, increase: 143.72KB
+4-8-2026 06:25:23-debug: refresh db internal success
+4-8-2026 06:25:23-debug: %cImport%c: D:\cocos_projects\Lottery - ( combien with backend )\assets\scripts\BetPanel.tsbackground: #aaff85; color: #000;color: #000;
+4-8-2026 06:25:23-debug: refresh db assets success
+4-8-2026 06:25:23-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:25:23-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:25:23-debug: asset-db:refresh-all-database (130ms)
+4-8-2026 06:25:23-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:25:23-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+4-8-2026 06:25:25-debug: Query all assets info in project
+4-8-2026 06:25:25-debug: init custom config: keepNodeUuid: false, useCache: true
+4-8-2026 06:25:25-debug: Skip compress image, progress: 0%
+4-8-2026 06:25:25-debug: Init all bundles start..., progress: 0%
+4-8-2026 06:25:25-debug: Num of bundles: 2..., progress: 0%
+4-8-2026 06:25:25-debug: Query asset bundle start, progress: 0%
+4-8-2026 06:25:25-debug: // ---- build task Query asset bundle ----
+4-8-2026 06:25:25-debug: Init bundle root assets start..., progress: 0%
+4-8-2026 06:25:25-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+4-8-2026 06:25:25-debug:   Number of all scenes: 2
+4-8-2026 06:25:25-debug:   Number of all scripts: 16
+4-8-2026 06:25:25-debug:   Number of other assets: 341
+4-8-2026 06:25:25-debug: Init bundle root assets success..., progress: 0%
+4-8-2026 06:25:25-debug: // ---- build task Query asset bundle ---- (8ms)
+4-8-2026 06:25:25-log: run build task Query asset bundle success in 8 ms√, progress: 5%
+4-8-2026 06:25:25-debug: [Build Memory track]: Query asset bundle start:224.16MB, end 224.73MB, increase: 577.55KB
+4-8-2026 06:25:25-debug: Query asset bundle start, progress: 5%
+4-8-2026 06:25:25-debug: // ---- build task Query asset bundle ----
+4-8-2026 06:25:25-debug: // ---- build task Query asset bundle ---- (3ms)
+4-8-2026 06:25:25-log: run build task Query asset bundle success in 3 ms√, progress: 10%
+4-8-2026 06:25:25-debug: Sort some build options to settings.json start, progress: 10%
+4-8-2026 06:25:25-debug: [Build Memory track]: Query asset bundle start:224.75MB, end 224.09MB, increase: -685.12KB
+4-8-2026 06:25:25-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 06:25:25-log: run build task Sort some build options to settings.json success in 2 ms√, progress: 12%
+4-8-2026 06:25:25-debug: [Build Memory track]: Sort some build options to settings.json start:224.11MB, end 224.15MB, increase: 35.30KB
+4-8-2026 06:25:25-debug: // ---- build task Sort some build options to settings.json ---- (2ms)
+4-8-2026 06:25:25-debug: Fill script data to settings start, progress: 12%
+4-8-2026 06:25:25-debug: // ---- build task Fill script data to settings ----
+4-8-2026 06:25:25-debug: // ---- build task Fill script data to settings ---- (3ms)
+4-8-2026 06:25:25-debug: [Build Memory track]: Fill script data to settings start:224.18MB, end 224.20MB, increase: 26.00KB
+4-8-2026 06:25:25-log: run build task Fill script data to settings success in 3 ms√, progress: 13%
+4-8-2026 06:25:25-debug: Sort some build options to settings.json start, progress: 13%
+4-8-2026 06:25:25-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 06:25:25-debug: // ---- build task Sort some build options to settings.json ---- (5ms)
+4-8-2026 06:25:25-log: run build task Sort some build options to settings.json success in 5 ms√, progress: 15%
+4-8-2026 06:25:25-debug: [Build Memory track]: Sort some build options to settings.json start:224.23MB, end 224.36MB, increase: 130.24KB
+4-8-2026 06:26:18-debug: refresh db internal success
+4-8-2026 06:26:18-debug: refresh db assets success
+4-8-2026 06:26:18-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:26:18-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:26:18-debug: asset-db:refresh-all-database (131ms)
+4-8-2026 06:26:18-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:26:18-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:26:26-debug: refresh db internal success
+4-8-2026 06:26:26-debug: refresh db assets success
+4-8-2026 06:26:26-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:26:26-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:26:26-debug: asset-db:refresh-all-database (121ms)
+4-8-2026 06:26:26-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 06:26:26-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 06:31:23-debug: refresh db internal success
+4-8-2026 06:31:23-debug: refresh db assets success
+4-8-2026 06:31:23-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:31:23-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:31:23-debug: asset-db:refresh-all-database (122ms)
+4-8-2026 06:31:23-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 06:31:23-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 06:36:16-debug: refresh db internal success
+4-8-2026 06:36:17-debug: refresh db assets success
+4-8-2026 06:36:17-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:36:17-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:36:17-debug: asset-db:refresh-all-database (120ms)
+4-8-2026 06:36:17-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:36:17-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:36:18-debug: refresh db internal success
+4-8-2026 06:36:18-debug: refresh db assets success
+4-8-2026 06:36:18-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:36:18-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:36:18-debug: asset-db:refresh-all-database (123ms)
+4-8-2026 06:36:18-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:36:18-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:36:21-debug: refresh db internal success
+4-8-2026 06:36:21-debug: refresh db assets success
+4-8-2026 06:36:21-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:36:21-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:36:21-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 06:36:21-debug: asset-db:refresh-all-database (128ms)
+4-8-2026 06:36:21-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+4-8-2026 06:43:26-debug: refresh db internal success
+4-8-2026 06:43:26-debug: refresh db assets success
+4-8-2026 06:43:26-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 06:43:26-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 06:43:26-debug: asset-db:refresh-all-database (122ms)
+4-8-2026 06:43:26-debug: asset-db:worker-effect-data-processing (3ms)
+4-8-2026 06:43:26-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 07:17:33-debug: refresh db internal success
+4-8-2026 07:17:33-debug: refresh db assets success
+4-8-2026 07:17:33-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 07:17:33-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 07:17:33-debug: asset-db:refresh-all-database (124ms)
+4-8-2026 07:17:33-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 07:17:33-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+4-8-2026 07:25:12-debug: refresh db internal success
+4-8-2026 07:25:12-debug: refresh db assets success
+4-8-2026 07:25:12-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 07:25:12-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 07:25:12-debug: asset-db:refresh-all-database (128ms)
+4-8-2026 07:25:12-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 07:25:12-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+4-8-2026 07:45:19-debug: Query all assets info in project
+4-8-2026 07:45:19-debug: init custom config: keepNodeUuid: false, useCache: true
+4-8-2026 07:45:19-debug: Skip compress image, progress: 0%
+4-8-2026 07:45:19-debug: Init all bundles start..., progress: 0%
+4-8-2026 07:45:19-debug: Query asset bundle start, progress: 0%
+4-8-2026 07:45:19-debug: Num of bundles: 2..., progress: 0%
+4-8-2026 07:45:19-debug: // ---- build task Query asset bundle ----
+4-8-2026 07:45:19-debug: Init bundle root assets start..., progress: 0%
+4-8-2026 07:45:19-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+4-8-2026 07:45:20-debug:   Number of all scripts: 16
+4-8-2026 07:45:20-debug:   Number of other assets: 341
+4-8-2026 07:45:20-debug:   Number of all scenes: 2
+4-8-2026 07:45:20-debug: Init bundle root assets success..., progress: 0%
+4-8-2026 07:45:20-debug: // ---- build task Query asset bundle ---- (71ms)
+4-8-2026 07:45:20-log: run build task Query asset bundle success in 71 ms√, progress: 5%
+4-8-2026 07:45:20-debug: [Build Memory track]: Query asset bundle start:233.95MB, end 233.74MB, increase: -219.15KB
+4-8-2026 07:45:20-debug: // ---- build task Query asset bundle ----
+4-8-2026 07:45:20-debug: Query asset bundle start, progress: 5%
+4-8-2026 07:45:20-debug: // ---- build task Query asset bundle ---- (4ms)
+4-8-2026 07:45:20-log: run build task Query asset bundle success in 4 ms√, progress: 10%
+4-8-2026 07:45:20-debug: [Build Memory track]: Query asset bundle start:233.77MB, end 233.87MB, increase: 109.41KB
+4-8-2026 07:45:20-debug: Sort some build options to settings.json start, progress: 10%
+4-8-2026 07:45:20-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 07:45:20-debug: // ---- build task Sort some build options to settings.json ---- (2ms)
+4-8-2026 07:45:20-log: run build task Sort some build options to settings.json success in 2 ms√, progress: 12%
+4-8-2026 07:45:20-debug: [Build Memory track]: Sort some build options to settings.json start:233.90MB, end 233.93MB, increase: 29.05KB
+4-8-2026 07:45:20-debug: Fill script data to settings start, progress: 12%
+4-8-2026 07:45:20-debug: // ---- build task Fill script data to settings ----
+4-8-2026 07:45:20-debug: Sort some build options to settings.json start, progress: 13%
+4-8-2026 07:45:20-debug: [Build Memory track]: Fill script data to settings start:233.96MB, end 233.99MB, increase: 28.79KB
+4-8-2026 07:45:20-log: run build task Fill script data to settings success in 2 ms√, progress: 13%
+4-8-2026 07:45:20-debug: // ---- build task Fill script data to settings ---- (2ms)
+4-8-2026 07:45:20-debug: // ---- build task Sort some build options to settings.json ----
+4-8-2026 07:45:20-debug: // ---- build task Sort some build options to settings.json ---- (7ms)
+4-8-2026 07:45:20-log: run build task Sort some build options to settings.json success in 7 ms√, progress: 15%
+4-8-2026 07:45:20-debug: [Build Memory track]: Sort some build options to settings.json start:234.02MB, end 233.38MB, increase: -654.99KB
+4-8-2026 22:00:59-debug: refresh db internal success
+4-8-2026 22:00:59-debug: refresh db assets success
+4-8-2026 22:00:59-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 22:00:59-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 22:00:59-debug: asset-db:refresh-all-database (593ms)
+4-8-2026 22:00:59-debug: asset-db:worker-effect-data-processing (2ms)
+4-8-2026 22:00:59-debug: asset-db-hook-engine-extends-afterRefresh (4ms)
+4-8-2026 22:27:29-debug: refresh db internal success
+4-8-2026 22:27:29-debug: refresh db assets success
+4-8-2026 22:27:29-debug: Run asset db hook engine-extends:afterRefresh ...
+4-8-2026 22:27:29-debug: Run asset db hook engine-extends:afterRefresh success!
+4-8-2026 22:27:29-debug: asset-db:refresh-all-database (329ms)
+4-8-2026 22:27:29-debug: asset-db:worker-effect-data-processing (1ms)
+4-8-2026 22:27:29-debug: asset-db-hook-engine-extends-afterRefresh (2ms)

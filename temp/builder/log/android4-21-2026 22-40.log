@@ -1,0 +1,681 @@
+4-21-2026 22:40:18 - debug: =================================== build Task (android) Start ================================
+4-21-2026 22:40:18 - debug: Start build task, options:{"name":"Lottery","server":"","engineModulesConfigKey":"defaultConfig","platform":"android","buildPath":"D:\\cocos_projects","debug":false,"buildMode":"normal","mangleProperties":false,"md5Cache":false,"skipCompressTexture":false,"sourceMaps":false,"overwriteProjectSettings":{"macroConfig":{"cleanupImageCache":"inherit-project-setting"},"includeModules":{"physics":"inherit-project-setting","physics-2d":"inherit-project-setting","gfx-webgl2":"off"}},"nativeCodeBundleMode":"wasm","polyfills":{"asyncFunctions":false},"experimentalEraseModules":false,"startSceneAssetBundle":false,"bundleConfigs":[],"inlineEnum":true,"useBuiltinServer":false,"md5CacheOptions":{"excludes":[],"includes":[],"replaceOnly":[],"handleTemplateMd5Link":true},"mainBundleIsRemote":false,"mainBundleCompressionType":"merge_dep","useSplashScreen":true,"bundleCommonChunk":false,"packAutoAtlas":true,"startScene":"6603d72c-4573-46c1-b2ef-cffecbdecec0","outputName":"android","taskName":"android","scenes":[{"url":"db://assets/scenes/MainScene.scene","uuid":"6603d72c-4573-46c1-b2ef-cffecbdecec0"},{"url":"db://assets/scenes/RocketCrashGameScene.scene","uuid":"a34710b3-3e35-4fe8-99d7-7e3350c648d2"}],"wasmCompressionMode":false,"binGroupConfig":{"threshold":16,"enable":false},"packages":{"android":{"packageName":"com.yourcompany.mygame","resizeableActivity":true,"maxAspectRatio":"2.4","orientation":{"portrait":false,"upsideDown":false,"landscapeRight":true,"landscapeLeft":true},"apiLevel":23,"appABIs":["arm64-v8a"],"useDebugKeystore":true,"keystorePath":"","keystorePassword":"","keystoreAlias":"","keystoreAliasPassword":"","appBundle":false,"androidInstant":false,"inputSDK":false,"isSoFileCompressed":true,"remoteUrl":"","sdkPath":"","ndkPath":"","javaHome":"","javaPath":"","renderBackEnd":{"vulkan":false,"gles3":true,"gles2":true},"swappy":false,"__version__":"1.0.1"},"native":{"encrypted":false,"xxteaKey":"cdrStDWj9JBb/Dt7","compressZip":false,"JobSystem":"none","__version__":"1.0.2"}},"__version__":"1.3.9","logDest":"project://temp/builder/log/android4-21-2026 22-40.log"}
+4-21-2026 22:40:18 - debug: Build with Cocos Creator 3.8.8
+4-21-2026 22:40:18 - debug: native:(onBeforeBuild) start..., progress: 0%
+4-21-2026 22:40:18 - debug: // ---- build task native：onBeforeBuild ----
+4-21-2026 22:40:18 - debug: // ---- build task native：onBeforeBuild ---- (25ms)
+4-21-2026 22:40:18 - debug: native:(onBeforeBuild) in 25 ms ✓, progress: 2%
+4-21-2026 22:40:18 - debug: cocos-service:(onBeforeBuild) start..., progress: 2%
+4-21-2026 22:40:18 - debug: // ---- build task cocos-service：onBeforeBuild ----
+4-21-2026 22:40:18 - debug: // ---- build task cocos-service：onBeforeBuild ---- (22ms)
+4-21-2026 22:40:18 - debug: cocos-service:(onBeforeBuild) in 22 ms ✓, progress: 4%
+4-21-2026 22:40:18 - debug: scene:(onBeforeBuild) start..., progress: 4%
+4-21-2026 22:40:18 - debug: // ---- build task scene：onBeforeBuild ----
+4-21-2026 22:40:18 - debug: // ---- build task scene：onBeforeBuild ---- (27ms)
+4-21-2026 22:40:18 - debug: scene:(onBeforeBuild) in 27 ms ✓, progress: 5%
+4-21-2026 22:40:18 - debug: Start lock asset db..., progress: 5%
+4-21-2026 22:40:18 - log: Asset DB is paused with build!
+4-21-2026 22:40:18 - debug: Query all assets info in project
+4-21-2026 22:40:18 - warn: 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+4-21-2026 22:40:18 - debug: init custom config: keepNodeUuid: false, useCache: true
+4-21-2026 22:40:18 - debug: native:(onAfterInit) start..., progress: 5%
+4-21-2026 22:40:18 - debug: // ---- build task native：onAfterInit ----
+4-21-2026 22:40:23 - debug: Native engine root:C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\native
+4-21-2026 22:40:24 - debug: // ---- build task native：onAfterInit ---- (5594ms)
+4-21-2026 22:40:24 - debug: native:(onAfterInit) in 5594 ms ✓, progress: 7%
+4-21-2026 22:40:24 - debug: android:(onAfterInit) start..., progress: 7%
+4-21-2026 22:40:24 - debug: // ---- build task android：onAfterInit ----
+4-21-2026 22:40:24 - error: Error: ENOENT: no such file or directory, stat 'C:\Java\jdk-11.0.29+7'    at statSync (node:fs:1665:25)    at Object.t.statSync (node:electron/js2c/node_init:2:5397)    at C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\node_modules\graceful-fs\polyfills.js:308:16    at generateOptions (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\android\dist\builder\hooks.ccc:1:849)    at BuildTask.onAfterInit (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\android\dist\builder\hooks.ccc:1:2367)    at BuildTask.handleHook (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:14094)    at BuildTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1233)    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3903)    at build (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4763)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-21-2026 22:40:24 - debug: // ---- build task android：onAfterInit ---- (28ms)
+4-21-2026 22:40:24 - debug: android:(onAfterInit) in 28 ms ✓, progress: 9%
+4-21-2026 22:40:24 - debug: cocos-service:(onAfterInit) start..., progress: 9%
+4-21-2026 22:40:24 - debug: // ---- build task cocos-service：onAfterInit ----
+4-21-2026 22:40:24 - debug: // ---- build task cocos-service：onAfterInit ---- (23ms)
+4-21-2026 22:40:24 - debug: cocos-service:(onAfterInit) in 23 ms ✓, progress: 11%
+4-21-2026 22:40:24 - debug: Skip compress image, progress: 0%
+4-21-2026 22:40:24 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 11%
+4-21-2026 22:40:24 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 0%
+4-21-2026 22:40:24 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ----
+4-21-2026 22:40:24 - debug: [adsense-h5g-plugin] remove script success
+4-21-2026 22:40:24 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ---- (23ms)
+4-21-2026 22:40:24 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 23 ms ✓, progress: 11%
+4-21-2026 22:40:24 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 23 ms ✓, progress: 7%
+4-21-2026 22:40:24 - debug: Init all bundles start..., progress: 11%
+4-21-2026 22:40:24 - debug: Init all bundles start..., progress: 7%
+4-21-2026 22:40:24 - debug: Num of bundles: 2..., progress: 11%
+4-21-2026 22:40:24 - debug: Num of bundles: 2..., progress: 7%
+4-21-2026 22:40:24 - debug: native:(onAfterBundleInit) start..., progress: 11%
+4-21-2026 22:40:24 - debug: native:(onAfterBundleInit) start..., progress: 7%
+4-21-2026 22:40:24 - debug: // ---- build task native：onAfterBundleInit ----
+4-21-2026 22:40:24 - debug: // ---- build task native：onAfterBundleInit ---- (33ms)
+4-21-2026 22:40:24 - debug: native:(onAfterBundleInit) in 33 ms ✓, progress: 11%
+4-21-2026 22:40:24 - debug: native:(onAfterBundleInit) in 33 ms ✓, progress: 13%
+4-21-2026 22:40:24 - debug: android:(onAfterBundleInit) start..., progress: 11%
+4-21-2026 22:40:24 - debug: android:(onAfterBundleInit) start..., progress: 13%
+4-21-2026 22:40:24 - debug: // ---- build task android：onAfterBundleInit ----
+4-21-2026 22:40:24 - debug: // ---- build task android：onAfterBundleInit ---- (19ms)
+4-21-2026 22:40:24 - debug: android:(onAfterBundleInit) in 19 ms ✓, progress: 11%
+4-21-2026 22:40:24 - debug: android:(onAfterBundleInit) in 19 ms ✓, progress: 20%
+4-21-2026 22:40:24 - debug: Query asset bundle start, progress: 11%
+4-21-2026 22:40:24 - debug: // ---- build task Query asset bundle ----
+4-21-2026 22:40:24 - debug: Init bundle root assets start..., progress: 11%
+4-21-2026 22:40:24 - debug: Init bundle root assets start..., progress: 20%
+4-21-2026 22:40:24 - debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+4-21-2026 22:40:24 - debug:   Number of all scenes: 2
+4-21-2026 22:40:24 - debug:   Number of all scripts: 16
+4-21-2026 22:40:24 - debug:   Number of other assets: 341
+4-21-2026 22:40:24 - debug: Init bundle root assets success..., progress: 11%
+4-21-2026 22:40:24 - debug: Init bundle root assets success..., progress: 20%
+4-21-2026 22:40:24 - debug: reload all scripts.
+4-21-2026 22:40:24 - log: creating executor ...
+4-21-2026 22:40:24 - debug: [[Executor]] reload before lock
+4-21-2026 22:40:24 - debug: Set detail map pack:///resolution-detail-map.json: {}
+4-21-2026 22:40:24 - groupCollapsed: Invalidate all modules
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\93\93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\93\93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/base" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl2" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-empty" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgpu" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/3d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/animation" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/skeletal-animation" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/rich-text" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/mask" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/graphics" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui-skew" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/affine-transform" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting-2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle-2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-framework" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-cannon" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-physx" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-ammo" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-builtin" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-framework" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-jsb" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-builtin" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-wasm" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/intersection-2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/primitive" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/profiler" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/geometry-renderer" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/audio" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/video" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/xr" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/light-probe" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/terrain" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/webview" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tween" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tiled-map" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/vendor-google" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/spine" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/dragon-bones" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline-post-process" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/legacy-pipeline" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/base" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl2" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-empty" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgpu" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/3d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/animation" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/skeletal-animation" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/rich-text" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/mask" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/graphics" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui-skew" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/affine-transform" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting-2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle-2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-framework" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-cannon" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-physx" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-ammo" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-builtin" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-framework" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-builtin" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-wasm" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/intersection-2d" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/primitive" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/profiler" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/geometry-renderer" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/audio" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/video" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/xr" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/light-probe" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/terrain" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/webview" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tween" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tiled-map" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/spine" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/dragon-bones" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline-post-process" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/legacy-pipeline" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/vendor-google" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-jsb" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js" loaded.
+4-21-2026 22:40:24 - debug: Invalidating 'pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js'
+4-21-2026 22:40:24 - groupEnd: Invalidate all modules
+4-21-2026 22:40:24 - groupCollapsed: Imports all modules
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\6d\6d8fd2b0177941b032ddc0733af48a561fb60657.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\6d\6d8fd2b0177941b032ddc0733af48a561fb60657.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\50\50ec684ab28702df18cf262b25c26ec6d899c3a5.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\50\50ec684ab28702df18cf262b25c26ec6d899c3a5.js is not in module cache!
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\6a\6a5019a719a9014c047e67aa1cf34453ab8392ce.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\6a\6a5019a719a9014c047e67aa1cf34453ab8392ce.js is not in module cache!
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\e2\e2831fde95d58c09916d0f882742b7597544b8d1.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\e2\e2831fde95d58c09916d0f882742b7597544b8d1.js is not in module cache!
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\fd\fd74c742a972dbbcd3691d204a338b19a4515b62.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\fd\fd74c742a972dbbcd3691d204a338b19a4515b62.js is not in module cache!
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\7d\7dd5f1b51da4ae6cb44c6f9d41d8fc719b109223.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\7d\7dd5f1b51da4ae6cb44c6f9d41d8fc719b109223.js is not in module cache!
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\b1\b18130d786bcadd1d0cb653401afdf2ede79b799.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\b1\b18130d786bcadd1d0cb653401afdf2ede79b799.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/engine-export-to-editor/cc/editor/populate-internal-constants" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/7d/7dd5f1b51da4ae6cb44c6f9d41d8fc719b109223.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "cce:/internal/x/engine-export-to-editor/cc/editor/populate-internal-constants" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Register BuiltinPipelineSettings
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/e2/e2831fde95d58c09916d0f882742b7597544b8d1.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/fd/fd74c742a972dbbcd3691d204a338b19a4515b62.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Register BuiltinPipelinePassBuilder
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/b1/b18130d786bcadd1d0cb653401afdf2ede79b799.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Register BuiltinDepthOfFieldPass
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/50/50ec684ab28702df18cf262b25c26ec6d899c3a5.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\62\621a159ce4a7bac550092546e00c97e12458f12b.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\62\621a159ce4a7bac550092546e00c97e12458f12b.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Register DebugViewRuntimeControl
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/62/621a159ce4a7bac550092546e00c97e12458f12b.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\35\35ae4ae017d5fee27722fc728cc9e8d75005e31f.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\35\35ae4ae017d5fee27722fc728cc9e8d75005e31f.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Register BetPanel
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/35/35ae4ae017d5fee27722fc728cc9e8d75005e31f.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\9d\9dd03fab75d75a691a5e9d081291e7f55df75dd1.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\9d\9dd03fab75d75a691a5e9d081291e7f55df75dd1.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Register CrashList
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/9d/9dd03fab75d75a691a5e9d081291e7f55df75dd1.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\d7\d7592f2b51638970ee7798a75944745369ff29fc.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\d7\d7592f2b51638970ee7798a75944745369ff29fc.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Register Grid
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/d7/d7592f2b51638970ee7798a75944745369ff29fc.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\ea\ea0f315369d5505a812d064e158056a1d5656d17.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\ea\ea0f315369d5505a812d064e158056a1d5656d17.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Register GridGroup
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/ea/ea0f315369d5505a812d064e158056a1d5656d17.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\8a\8a60d7ba3b91f834f7f09928e821768b76ec8569.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\8a\8a60d7ba3b91f834f7f09928e821768b76ec8569.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Register MainMenu_js
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/8a/8a60d7ba3b91f834f7f09928e821768b76ec8569.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\f5\f5d2ea6b019eb433750b98268158e0ce2f82dce7.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\f5\f5d2ea6b019eb433750b98268158e0ce2f82dce7.js is not in module cache!
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\59\59c6b20bb7ba4574a6cb5207b776be5db7e15eb0.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\59\59c6b20bb7ba4574a6cb5207b776be5db7e15eb0.js is not in module cache!
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\3f\3ff310c117c59ce6b2e444492da90a36edea5a25.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\3f\3ff310c117c59ce6b2e444492da90a36edea5a25.js is not in module cache!
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\5c\5c32372867dc61a34ef0a821212e9027f6e15211.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\5c\5c32372867dc61a34ef0a821212e9027f6e15211.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Register RocketLoadingSpinner
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/3f/3ff310c117c59ce6b2e444492da90a36edea5a25.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/59/59c6b20bb7ba4574a6cb5207b776be5db7e15eb0.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Register UserBalance
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/5c/5c32372867dc61a34ef0a821212e9027f6e15211.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Register RocketCrashGame
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/f5/f5d2ea6b019eb433750b98268158e0ce2f82dce7.js" loaded.
+4-21-2026 22:40:24 - debug: D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\78\7893574a1f53206d11233bf140d7c9bc51625bf6.js resolved to D:\cocos_projects\Lottery - ( combien with backend )\temp\programming\packer-driver\targets\editor\chunks\78\7893574a1f53206d11233bf140d7c9bc51625bf6.js is not in module cache!
+4-21-2026 22:40:24 - debug: [[Executor]] Register UsersBetList
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/78/7893574a1f53206d11233bf140d7c9bc51625bf6.js" loaded.
+4-21-2026 22:40:24 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+4-21-2026 22:40:24 - groupEnd: Imports all modules
+4-21-2026 22:40:24 - debug: [[Executor]] after unlock
+4-21-2026 22:40:24 - debug: Incremental keys: regeneratorRuntime,b2jsb
+4-21-2026 22:40:24 - debug: Init bundle share assets start..., progress: 11%
+4-21-2026 22:40:24 - debug: Init bundle share assets start..., progress: 20%
+4-21-2026 22:40:24 - debug: Init bundle share assets success..., progress: 11%
+4-21-2026 22:40:24 - debug: Init bundle share assets success..., progress: 20%
+4-21-2026 22:40:24 - debug: handle json group in bundle internal
+4-21-2026 22:40:24 - debug: handle json group in bundle internal success
+4-21-2026 22:40:24 - debug: handle json group in bundle main
+4-21-2026 22:40:24 - debug: init image compress task 0 in bundle internal
+4-21-2026 22:40:24 - debug: handle json group in bundle main success
+4-21-2026 22:40:24 - debug: init image compress task 0 in bundle main
+4-21-2026 22:40:24 - debug: // ---- build task Query asset bundle ---- (492ms)
+4-21-2026 22:40:24 - log: run build task Query asset bundle success in 492 ms√, progress: 16%
+4-21-2026 22:40:24 - debug: [Build Memory track]: Query asset bundle start:239.81MB, end 229.13MB, increase: -10941.76KB
+4-21-2026 22:40:24 - debug: Query asset bundle start, progress: 16%
+4-21-2026 22:40:24 - debug: // ---- build task Query asset bundle ----
+4-21-2026 22:40:24 - debug: // ---- build task Query asset bundle ---- (22ms)
+4-21-2026 22:40:24 - log: run build task Query asset bundle success in 22 ms√, progress: 21%
+4-21-2026 22:40:24 - debug: [Build Memory track]: Query asset bundle start:229.17MB, end 229.32MB, increase: 159.65KB
+4-21-2026 22:40:24 - debug: native:(onAfterBundleDataTask) start..., progress: 21%
+4-21-2026 22:40:24 - debug: native:(onAfterBundleDataTask) start..., progress: 20%
+4-21-2026 22:40:24 - debug: // ---- build task native：onAfterBundleDataTask ----
+4-21-2026 22:40:24 - debug: // ---- build task native：onAfterBundleDataTask ---- (18ms)
+4-21-2026 22:40:24 - debug: native:(onAfterBundleDataTask) in 18 ms ✓, progress: 21%
+4-21-2026 22:40:24 - debug: native:(onAfterBundleDataTask) in 18 ms ✓, progress: 27%
+4-21-2026 22:40:24 - debug: Build script start, progress: 21%
+4-21-2026 22:40:24 - debug: // ---- build task Build script ----
+4-21-2026 22:40:25 - log: [buildPolyfillsCommand]enter sub process 12756, 9229, see: chrome://inspect/#devices
+4-21-2026 22:40:26 - log: [buildPolyfillsCommand]Caught exception during build core-js: WebpackOptionsValidationError: Invalid configuration object. Webpack has been initialised using a configuration object that does not match the API schema. - configuration.entry should be an non-empty array.   -> A non-empty array of non-empty stringsThis may indicates the core-js polyfill is not necessary. See https://github.com/zloirock/core-js/issues/822
+4-21-2026 22:40:26 - debug: execute-script-end with buildPolyfillsCommand 2108ms
+4-21-2026 22:40:26 - debug: Generate systemJs..., progress: 21%
+4-21-2026 22:40:30 - debug: execute-script-end with buildSystemJsCommand 3829ms
+4-21-2026 22:40:30 - debug: Build project script start..., progress: 21%
+4-21-2026 22:40:30 - debug: Build project script start..., progress: 27%
+4-21-2026 22:40:35 - log: [buildScriptCommand]Number of non-entry chunks: 2
+4-21-2026 22:40:35 - debug: execute-script-end with buildScriptCommand 4329ms
+4-21-2026 22:40:35 - debug: Copy externalScripts success!
+4-21-2026 22:40:35 - debug: Build project script in (4407 ms) √, progress: 21%
+4-21-2026 22:40:35 - debug: Build project script in (4407 ms) √, progress: 27%
+4-21-2026 22:40:35 - debug: Build engine start..., progress: 21%
+4-21-2026 22:40:35 - debug: mangleProperties is enabled, found engine-mangle-config.json, use it
+4-21-2026 22:40:35 - debug: Engine cache (C:\Users\Administrator\AppData\Local\Temp\CocosCreator\3.8.8\builder\engine\12f2b9329bc0685bcb42e7aef9ed894e) does not exist.
+4-21-2026 22:40:35 - debug: mangleProperties is disabled, platform: ANDROID
+4-21-2026 22:40:35 - debug: Cache is invalid, start build engine with options: {  "incremental": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\12f2b9329bc0685bcb42e7aef9ed894e.watch-files.json",  "engine": "C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine",  "out": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\12f2b9329bc0685bcb42e7aef9ed894e",  "moduleFormat": "system",  "compress": true,  "nativeCodeBundleMode": "wasm",  "sourceMap": false,  "targets": "chrome 80",  "loose": true,  "features": [    "2d",    "affine-transform",    "animation",    "audio",    "base",    "custom-pipeline",    "dragon-bones",    "graphics",    "intersection-2d",    "mask",    "particle-2d",    "physics-2d-box2d",    "profiler",    "rich-text",    "spine-3.8",    "tiled-map",    "tween",    "ui",    "video",    "webview",    "custom-pipeline-builtin-scripts"  ],  "platform": "ANDROID",  "flags": {    "DEBUG": false,    "LOAD_BULLET_MANUALLY": false,    "LOAD_SPINE_MANUALLY": false  },  "mode": "BUILD",  "metaFile": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\12f2b9329bc0685bcb42e7aef9ed894e.meta\\meta.json",  "wasmCompressionMode": false,  "inlineEnum": true,  "mangleProperties": false,  "mangleConfigJsonMtime": 0}
+4-21-2026 22:40:35 - debug: md5String: debug=false,sourceMaps=false,includeModules=["2d","affine-transform","animation","audio","base","custom-pipeline","dragon-bones","graphics","intersection-2d","mask","particle-2d","physics-2d-box2d","profiler","rich-text","spine-3.8","tiled-map","tween","ui","video","webview","custom-pipeline-builtin-scripts"],engineVersion="3.8.8",platformType="ANDROID",split=undefined,nativeCodeBundleMode="wasm",targets="chrome 80",entry="C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine",noDeprecatedFeatures=undefined,loose=true,assetURLFormat=undefined,flags={"DEBUG":false,"LOAD_BULLET_MANUALLY":false,"LOAD_SPINE_MANUALLY":false},preserveType=undefined,wasmCompressionMode=false,enableNamedRegisterForSystemJSModuleFormat=undefined,mangleProperties=false,inlineEnum=true,
+4-21-2026 22:40:35 - debug: Error: Exit process with code:null, signal:SIGTERM in task build-script    at ChildProcess.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\worker-pools\sub-process-manager.ccc:1:2409)    at ChildProcess.emit (node:events:519:28)    at Process.ChildProcess._handle.onexit (node:internal/child_process:294:12)
+4-21-2026 22:40:35 - log: [buildEngineCommand]enter sub process 20740, 9229, see: chrome://inspect/#devices
+4-21-2026 22:40:37 - log: [buildEngineCommand]start build engine with options: {"engine":"C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine","out":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\12f2b9329bc0685bcb42e7aef9ed894e","platform":"ANDROID","moduleFormat":"system","compress":true,"split":false,"nativeCodeBundleMode":"wasm","assetURLFormat":"runtime-resolved","noDeprecatedFeatures":false,"sourceMap":false,"features":["2d","affine-transform","animation","audio","base","custom-pipeline","dragon-bones","graphics","intersection-2d","mask","particle-2d","physics-2d-box2d","profiler","rich-text","spine-3.8","tiled-map","tween","ui","video","webview","custom-pipeline-builtin-scripts"],"loose":true,"mode":"BUILD","flags":{"DEBUG":false,"LOAD_BULLET_MANUALLY":false,"LOAD_SPINE_MANUALLY":false},"metaFile":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\12f2b9329bc0685bcb42e7aef9ed894e.meta\\meta.json","mangleProperties":false,"inlineEnum":true,"incremental":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\12f2b9329bc0685bcb42e7aef9ed894e.watch-files.json","targets":"chrome 80","wasmCompressionMode":false,"mangleConfigJsonMtime":0}
+4-21-2026 22:40:38 - log: [buildEngineCommand]Module source "internal-constants":function tryDefineGlobal (name, value) {    const _global = typeof window === 'undefined' ? global : window;    if (typeof _global[name] === 'undefined') {        return (_global[name] = value);    } else {        // eslint-disable-next-line @typescript-eslint/no-unsafe-return        return _global[name];    }}export const HTML5 = false;export const NATIVE = true;export const ANDROID = true;export const IOS = false;export const MAC = false;export const WINDOWS = false;export const LINUX = false;export const OHOS = false;export const OPEN_HARMONY = false;export const WECHAT = false;tryDefineGlobal('CC_WECHAT', false);export const WECHAT_MINI_PROGRAM = false;export const XIAOMI = false;tryDefineGlobal('CC_XIAOMI', false);export const ALIPAY = false;tryDefineGlobal('CC_ALIPAY', false);export const TAOBAO = false;export const TAOBAO_MINIGAME = false;export const BYTEDANCE = false;tryDefineGlobal('CC_BYTEDANCE', false);export const OPPO = false;tryDefineGlobal('CC_OPPO', false);export const VIVO = false;tryDefineGlobal('CC_VIVO', false);export const HUAWEI = false;tryDefineGlobal('CC_HUAWEI', false);export const MIGU = false;tryDefineGlobal('CC_MIGU', false);export const HONOR = false;tryDefineGlobal('CC_HONOR', false);export const COCOS_RUNTIME = false;tryDefineGlobal('CC_COCOS_RUNTIME', false);export const EDITOR = false;tryDefineGlobal('CC_EDITOR', false);export const EDITOR_NOT_IN_PREVIEW = false;export const PREVIEW = false;tryDefineGlobal('CC_PREVIEW', false);export const BUILD = true;tryDefineGlobal('CC_BUILD', true);export const TEST = false;tryDefineGlobal('CC_TEST', false);export const DEBUG = false;tryDefineGlobal('CC_DEBUG', false);export const SERVER_MODE = false;export const DEV = false;tryDefineGlobal('CC_DEV', false);export const MINIGAME = false;tryDefineGlobal('CC_MINIGAME', false);export const RUNTIME_BASED = false;tryDefineGlobal('CC_RUNTIME_BASED', false);export const SUPPORT_JIT = true;tryDefineGlobal('CC_SUPPORT_JIT', true);export const JSB = true;tryDefineGlobal('CC_JSB', true);export const NOT_PACK_PHYSX_LIBS = false;export const NET_MODE = 0;export const WEBGPU = false;export const NATIVE_CODE_BUNDLE_MODE = 1;export const WASM_SUBPACKAGE = false;export const CULL_MESHOPT = true;export const LOAD_SPINE_MANUALLY = false;export const LOAD_BOX2D_MANUALLY = false;export const LOAD_BULLET_MANUALLY = false;export const LOAD_PHYSX_MANUALLY = false;export const USE_3D = false;export const USE_UI_SKEW = false;export const USE_XR = false;export const USE_SORTING_2D = false;
+4-21-2026 22:40:38 - log: [buildEngineCommand]Module source "cc":export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\sorting.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\animation.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\audio.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\base.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\dragon-bones.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\graphics.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\mask.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\physics-2d-box2d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\physics-2d-framework.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\profiler.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\rich-text.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\spine.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tiled-map.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tween.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\ui.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\video.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\webview.ts';
+4-21-2026 22:41:22 - log: The asset database is locked, asset operations(refresh) will delay response, please wait a moment.
+4-21-2026 22:41:26 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\dragon-bones\index.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\dragon-bones\index.jsb.ts
+4-21-2026 22:41:26 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\index.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\index.jsb.ts
+4-21-2026 22:41:26 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\index.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\index.jsb.ts
+4-21-2026 22:41:26 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\rendering\index.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\rendering\index.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\index.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\index.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\root.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\root.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\index.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\index.jsb.ts
+4-21-2026 22:41:26 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\rendering\custom\index.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\rendering\custom\index.jsb.ts
+4-21-2026 22:41:27 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\material.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\material.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\node.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\node.jsb.ts
+4-21-2026 22:41:28 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\index.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\index.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\pass.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\pass.jsb.ts
+4-21-2026 22:41:28 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\program-lib.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\program-lib.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\material-instance.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\material-instance.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\render-scene.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\render-scene.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\render-window.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\render-window.jsb.ts
+4-21-2026 22:41:29 - log: [buildEngineCommand]Redirect module internal:native to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\native-binding\impl.ts
+4-21-2026 22:41:29 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\asset-manager\builtin-res-mgr.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\asset-manager\builtin-res-mgr.jsb.ts
+4-21-2026 22:41:29 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\2d\renderer\native-2d.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\2d\renderer\native-2d.jsb.ts
+4-21-2026 22:41:29 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\runtime-exports.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\index-empty.ts
+4-21-2026 22:41:29 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\asset.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\asset.jsb.ts
+4-21-2026 22:41:30 - log: [buildEngineCommand]Redirect module pal/audio to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\audio\native\player.ts
+4-21-2026 22:41:30 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-base.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-base.jsb.ts
+4-21-2026 22:41:30 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-2d.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-2d.jsb.ts
+4-21-2026 22:41:30 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\image-asset.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\image-asset.jsb.ts
+4-21-2026 22:41:30 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\misc\create-mesh.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\misc\create-mesh.jsb.ts
+4-21-2026 22:41:30 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\assets\mesh.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\assets\mesh.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\models\morph-model.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\models\morph-model.jsb.ts
+4-21-2026 22:41:30 - log: [buildEngineCommand]Redirect module pal/minigame to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\minigame\non-minigame.ts
+4-21-2026 22:41:30 - log: [buildEngineCommand]Redirect module pal/screen-adapter to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\screen-adapter\native\screen-adapter.ts
+4-21-2026 22:41:31 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\scene-asset.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\scene-asset.jsb.ts
+4-21-2026 22:41:31 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\camera.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\camera.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\submodel.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\submodel.jsb.ts
+4-21-2026 22:41:31 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\native-pools.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\native-pools.jsb.ts
+4-21-2026 22:41:31 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\render-texture.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\render-texture.jsb.ts
+4-21-2026 22:41:31 - log: [buildEngineCommand]Redirect module pal/system-info to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\system-info\native\system-info.tsRedirect module pal/env to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\env\native\env.ts
+4-21-2026 22:41:31 - log: [buildEngineCommand]Redirect module pal/pacer to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\pacer\pacer-native.ts
+4-21-2026 22:41:32 - log: [buildEngineCommand]Redirect module pal/input to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\input\native\index.ts
+4-21-2026 22:41:32 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\buffer-asset.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\buffer-asset.jsb.ts
+4-21-2026 22:41:34 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\scene.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\scene.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\scene-globals.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\scene-globals.jsb.ts
+4-21-2026 22:41:34 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-version.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-version-3.8.ts
+4-21-2026 22:41:34 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\base\pipeline-state.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\base\pipeline-state.jsb.ts
+4-21-2026 22:41:35 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\simple-texture.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\simple-texture.jsb.ts
+4-21-2026 22:41:35 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\effect-asset.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\effect-asset.jsb.ts
+4-21-2026 22:41:35 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\model.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\model.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\reflection-probe.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\reflection-probe.jsb.ts
+4-21-2026 22:41:35 - log: [buildEngineCommand]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\rendering-sub-mesh.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\rendering-sub-mesh.jsb.tsRedirect module C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-cube.ts to C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-cube.jsb.ts
+4-21-2026 22:41:37 - log: [buildEngineCommand]Rollup warning 'THIS_IS_UNDEFINED' is omitted for C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\dragonbones-js\out\dragonBones.js
+4-21-2026 22:41:37 - log: [buildEngineCommand]Rollup warning 'THIS_IS_UNDEFINED' is omitted for C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\dragonbones-js\out\dragonBones.js
+4-21-2026 22:41:39 - log: [buildEngineCommand]==== Performance ====
+4-21-2026 22:41:39 - log: [buildEngineCommand]{"# BUILD":[36617.6157,715074160,881974668],"## initialize":[23171.031800000004,426323516,593229536],"- plugin 6 (node-resolve) - buildStart":[0.10389999999824795,-1452,166925220],"- plugin 8 (commonjs) - buildStart":[0.025199999996402767,3312,166929376],"- plugin 9 (@cocos/typescript) - buildStart":[23170.8258,426297764,593227544],"## generate module graph":[11263.304100000001,233808312,827038436],"- plugin 0 (commonjs--resolver) - resolveId":[23.01139999985753,2539216,1093928696],"- plugin 1 (@cocos/ccbuild|external-loader) - resolveId":[6.856999999603431,1955880,1093936116],"- plugin 2 (@cocos/ccbuild|module-overrides) - resolveId":[6.528699999696983,794632,1093941308],"- plugin 3 (virtual) - resolveId":[16.29639999961364,4208784,1093951256],"- plugin 1 (@cocos/ccbuild|external-loader) - load":[2.592999999964377,704812,1094362740],"- plugin 2 (@cocos/ccbuild|module-overrides) - load":[7.162099999943166,1264732,1094369836],"- plugin 3 (virtual) - load":[1.327300000069954,-1306232,1094372232],"- plugin 7 (json) - transform":[4.745500000019092,1229940,1094378100],"- plugin 8 (commonjs) - transform":[182.76990000004298,5727716,1091079604],"- plugin 10 (babel) - transform":[172.56160000001546,13449396,1091158164],"generate ast":[887.6074000000226,169860112,1093905572],"- plugin 4 (@cocos/ccbuild|module-query-plugin) - resolveId":[14.579199999985576,-2054528,1093959100],"- plugin 5 (ts-paths) - resolveId":[5.642900000115333,799644,1093964120],"- plugin 9 (@cocos/typescript) - resolveId":[1916.6978000000454,51000492,1094319080],"- plugin 10 (babel) - resolveId":[1.5438999999532825,91572,1090918312],"- plugin 6 (node-resolve) - resolveId":[6.628000000033353,860556,1090912836],"- plugin 6 (node-resolve) - load":[1.2654999999940628,232376,1094376188],"- plugin 8 (commonjs) - load":[1.7683999999426305,122408,1094380136],"- plugin 9 (@cocos/typescript) - load":[65.95509999994101,2291236,1091010512],"- plugin 10 (babel) - load":[183.55200000001787,11168404,1067765088],"## sort and bind modules":[174.6111000000019,12271904,839310540],"## mark included statements":[1997.9305999999997,42125300,881436000],"treeshaking pass 1":[578.474000000002,22590336,862094872],"treeshaking pass 2":[622.2345000000059,14314648,876409680],"treeshaking pass 3":[219.16100000000006,286256,876696096],"treeshaking pass 4":[123.15980000000127,4962660,881658916],"treeshaking pass 5":[96.45390000000043,-5451316,876207760],"treeshaking pass 6":[78.33619999999792,5991448,882199368],"treeshaking pass 7":[74.40950000000157,-5418740,876780788],"treeshaking pass 8":[68.61669999999867,1755164,878536112],"treeshaking pass 9":[69.01780000000144,1507996,880044268],"treeshaking pass 10":[66.87319999999454,1391180,881435608],"- plugin 8 (commonjs) - buildEnd":[0.007499999999708962,372,881438940],"- plugin 9 (@cocos/typescript) - buildEnd":[10.466599999999744,534396,881973496]}====             ====
+4-21-2026 22:41:45 - log: The asset database is locked, asset operations(refresh) will delay response, please wait a moment.
+4-21-2026 22:41:56 - debug: execute-script-end with buildEngineCommand 81500ms
+4-21-2026 22:41:56 - debug: build engine done: output: C:\Users\Administrator\AppData\Local\Temp\CocosCreator\3.8.8\builder\engine\12f2b9329bc0685bcb42e7aef9ed894e
+4-21-2026 22:41:56 - debug: Build engine in (81587 ms) √, progress: 21%
+4-21-2026 22:41:56 - debug: Copy plugin script ..., progress: 21%
+4-21-2026 22:41:56 - debug: Generate import-map..., progress: 21%
+4-21-2026 22:41:56 - debug: // ---- build task Build script ---- (92021ms)
+4-21-2026 22:41:56 - log: run build task Build script success in 1 min 32 s√, progress: 26%
+4-21-2026 22:41:56 - debug: [Build Memory track]: Build script start:229.60MB, end 227.89MB, increase: -1751.73KB
+4-21-2026 22:41:56 - debug: Build Assets start, progress: 26%
+4-21-2026 22:41:56 - debug: // ---- build task Build Assets ----
+4-21-2026 22:41:56 - debug: Build bundles..., progress: 26%
+4-21-2026 22:41:56 - debug: Pack Images start, progress: 26%
+4-21-2026 22:41:56 - debug: Pack Images start, progress: 27%
+4-21-2026 22:41:56 - debug: Number of pac assets: 1
+4-21-2026 22:41:56 - debug: No pack results
+4-21-2026 22:41:56 - debug: Compress image start..., progress: 26%
+4-21-2026 22:41:56 - debug: Compress image start..., progress: 27%
+4-21-2026 22:41:56 - group: Compress image...
+4-21-2026 22:41:56 - debug: sort compress task {}
+4-21-2026 22:41:56 - debug: Num of all image compress task 0, really: 0, configTasks: 0
+4-21-2026 22:41:56 - debug: No image need to compress
+4-21-2026 22:41:56 - groupEnd: Compress image...
+4-21-2026 22:41:56 - debug: Compress image success..., progress: 26%
+4-21-2026 22:41:56 - debug: Compress image success..., progress: 27%
+4-21-2026 22:41:56 - debug: Output asset in bundles start, progress: 26%
+4-21-2026 22:41:56 - debug: Output asset in bundles start, progress: 27%
+4-21-2026 22:41:56 - debug: Handle all json groups in bundle internal
+4-21-2026 22:41:56 - debug: handle json group
+4-21-2026 22:41:56 - debug: Handle all json groups in bundle main
+4-21-2026 22:41:56 - debug: handle json group
+4-21-2026 22:41:56 - debug: Error: Exit process with code:null, signal:SIGTERM in task build-engine    at ChildProcess.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\worker-pools\sub-process-manager.ccc:1:2409)    at ChildProcess.emit (node:events:519:28)    at Process.ChildProcess._handle.onexit (node:internal/child_process:294:12)
+4-21-2026 22:41:56 - debug: Json group(0227d21e6) compile success，json number: 6
+4-21-2026 22:41:57 - debug: Json group(04f923b60) compile success，json number: 6
+4-21-2026 22:41:57 - debug: handle single json
+4-21-2026 22:41:57 - debug: Json group(0f6f5587c) compile success，json number: 6
+4-21-2026 22:41:57 - debug: handle single json
+4-21-2026 22:41:57 - debug: Output asset in bundles success, progress: 26%
+4-21-2026 22:41:57 - debug: Output asset in bundles success, progress: 27%
+4-21-2026 22:41:57 - debug: Output asset in bundles start, progress: 26%
+4-21-2026 22:41:57 - debug: Output asset in bundles start, progress: 27%
+4-21-2026 22:41:57 - debug: compress config of bundle internal...
+4-21-2026 22:41:57 - debug: compress config of bundle internal success
+4-21-2026 22:41:57 - debug: compress config of bundle main...
+4-21-2026 22:41:57 - debug: compress config of bundle main success
+4-21-2026 22:41:57 - debug: output config of bundle internal
+4-21-2026 22:41:57 - debug: output config of bundle internal success
+4-21-2026 22:41:57 - debug: output config of bundle main
+4-21-2026 22:41:57 - debug: output config of bundle main success
+4-21-2026 22:41:57 - debug: Output asset in bundles success, progress: 26%
+4-21-2026 22:41:57 - debug: Output asset in bundles success, progress: 27%
+4-21-2026 22:41:57 - debug: // ---- build task Build Assets ---- (584ms)
+4-21-2026 22:41:57 - log: run build task Build Assets success in 584 ms√, progress: 31%
+4-21-2026 22:41:57 - debug: [Build Memory track]: Build Assets start:227.93MB, end 230.25MB, increase: 2.31MB
+4-21-2026 22:41:57 - debug: Sort some build options to settings.json start, progress: 31%
+4-21-2026 22:41:57 - debug: // ---- build task Sort some build options to settings.json ----
+4-21-2026 22:41:57 - debug: // ---- build task Sort some build options to settings.json ---- (20ms)
+4-21-2026 22:41:57 - log: run build task Sort some build options to settings.json success in 20 ms√, progress: 33%
+4-21-2026 22:41:57 - debug: [Build Memory track]: Sort some build options to settings.json start:230.35MB, end 229.68MB, increase: -692.56KB
+4-21-2026 22:41:57 - debug: Fill script data to settings start, progress: 33%
+4-21-2026 22:41:57 - debug: // ---- build task Fill script data to settings ----
+4-21-2026 22:41:57 - debug: // ---- build task Fill script data to settings ---- (18ms)
+4-21-2026 22:41:57 - log: run build task Fill script data to settings success in 18 ms√, progress: 34%
+4-21-2026 22:41:57 - debug: [Build Memory track]: Fill script data to settings start:229.72MB, end 229.79MB, increase: 74.43KB
+4-21-2026 22:41:57 - debug: Sort some build options to settings.json start, progress: 34%
+4-21-2026 22:41:57 - debug: // ---- build task Sort some build options to settings.json ----
+4-21-2026 22:41:57 - debug: // ---- build task Sort some build options to settings.json ---- (57ms)
+4-21-2026 22:41:57 - log: run build task Sort some build options to settings.json success in 57 ms√, progress: 36%
+4-21-2026 22:41:57 - debug: [Build Memory track]: Sort some build options to settings.json start:229.83MB, end 230.02MB, increase: 190.70KB
+4-21-2026 22:41:57 - debug: cocos-service:(onBeforeCompressSettings) start..., progress: 36%
+4-21-2026 22:41:57 - debug: // ---- build task cocos-service：onBeforeCompressSettings ----
+4-21-2026 22:41:57 - debug: // ---- build task cocos-service：onBeforeCompressSettings ---- (19ms)
+4-21-2026 22:41:57 - debug: cocos-service:(onBeforeCompressSettings) in 19 ms ✓, progress: 38%
+4-21-2026 22:41:57 - debug: Sort build template start, progress: 38%
+4-21-2026 22:41:57 - debug: // ---- build task Sort build template ----
+4-21-2026 22:41:57 - debug: // ---- build task Sort build template ---- (113ms)
+4-21-2026 22:41:57 - log: run build task Sort build template success in 113 ms√, progress: 43%
+4-21-2026 22:41:57 - debug: [Build Memory track]: Sort build template start:230.21MB, end 231.11MB, increase: 923.58KB
+4-21-2026 22:41:57 - debug: native:(onAfterCompressSettings) start..., progress: 43%
+4-21-2026 22:41:57 - debug: // ---- build task native：onAfterCompressSettings ----
+4-21-2026 22:41:59 - debug: generateCMakeConfig, {"CC_USE_GLES3":"set(CC_USE_GLES3 ON)","CC_USE_GLES2":"set(CC_USE_GLES2 ON)","USE_SERVER_MODE":"set(USE_SERVER_MODE OFF)","NET_MODE":"set(NET_MODE 0)","XXTEAKEY":"","CC_ENABLE_SWAPPY":"set(CC_ENABLE_SWAPPY OFF)","APP_NAME":"set(APP_NAME \"Lottery\")","COCOS_X_PATH":"set(COCOS_X_PATH \"C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/native\")","USE_JOB_SYSTEM_TASKFLOW":"set(USE_JOB_SYSTEM_TASKFLOW OFF)","USE_JOB_SYSTEM_TBB":"set(USE_JOB_SYSTEM_TBB OFF)","ENABLE_FLOAT_OUTPUT":"set(ENABLE_FLOAT_OUTPUT OFF)","USE_PHYSICS_PHYSX":"set(USE_PHYSICS_PHYSX OFF)","USE_BOX2D_JSB":"set(USE_BOX2D_JSB OFF)","USE_OCCLUSION_QUERY":"set(USE_OCCLUSION_QUERY OFF)","USE_GEOMETRY_RENDERER":"set(USE_GEOMETRY_RENDERER OFF)","USE_DEBUG_RENDERER":"set(USE_DEBUG_RENDERER OFF)","USE_AUDIO":"set(USE_AUDIO ON)","USE_VIDEO":"set(USE_VIDEO ON)","USE_WEBVIEW":"set(USE_WEBVIEW ON)","USE_SOCKET":"set(USE_SOCKET OFF)","USE_WEBSOCKET_SERVER":"set(USE_WEBSOCKET_SERVER OFF)","USE_VENDOR":"set(USE_VENDOR OFF)","USE_SPINE_3_8":"set(USE_SPINE_3_8 ON)","USE_SPINE_4_2":"set(USE_SPINE_4_2 OFF)","USE_DRAGONBONES":"set(USE_DRAGONBONES ON)","CC_USE_VULKAN":"set(CC_USE_VULKAN OFF)","USE_ADPF":"set(USE_ADPF ON)"}
+4-21-2026 22:41:59 - log: While replace template content, file D:\cocos_projects\android\proj\main.cpp
+4-21-2026 22:41:59 - log: While replace template content, file D:\cocos_projects\android\proj\main.m
+4-21-2026 22:41:59 - log: While replace template content, file D:\cocos_projects\Lottery - ( combien with backend )\native\engine\android/entry/src/main/config.json
+4-21-2026 22:41:59 - log: update settings.properties
+4-21-2026 22:41:59 - log: update gradle.properties
+4-21-2026 22:41:59 - log: AndroidAPI level 23
+4-21-2026 22:41:59 - log: android instant not configured
+4-21-2026 22:41:59 - debug: // ---- build task native：onAfterCompressSettings ---- (1785ms)
+4-21-2026 22:41:59 - debug: native:(onAfterCompressSettings) in 1785 ms ✓, progress: 45%
+4-21-2026 22:41:59 - debug: cocos-service:(onAfterCompressSettings) start..., progress: 45%
+4-21-2026 22:41:59 - debug: // ---- build task cocos-service：onAfterCompressSettings ----
+4-21-2026 22:41:59 - debug: // ---- build task cocos-service：onAfterCompressSettings ---- (16ms)
+4-21-2026 22:41:59 - debug: cocos-service:(onAfterCompressSettings) in 16 ms ✓, progress: 46%
+4-21-2026 22:41:59 - debug: Add md5 suffix to assets start, progress: 46%
+4-21-2026 22:41:59 - debug: // ---- build task Add md5 suffix to assets ----
+4-21-2026 22:41:59 - debug: // ---- build task Add md5 suffix to assets ---- (16ms)
+4-21-2026 22:41:59 - log: run build task Add md5 suffix to assets success in 16 ms√, progress: 56%
+4-21-2026 22:41:59 - debug: [Build Memory track]: Add md5 suffix to assets start:233.04MB, end 233.10MB, increase: 68.21KB
+4-21-2026 22:41:59 - debug: native:(onAfterBuild) start..., progress: 56%
+4-21-2026 22:41:59 - debug: // ---- build task native：onAfterBuild ----
+4-21-2026 22:41:59 - debug: // ---- build task native：onAfterBuild ---- (17ms)
+4-21-2026 22:41:59 - debug: native:(onAfterBuild) in 17 ms ✓, progress: 58%
+4-21-2026 22:41:59 - debug: cocos-service:(onAfterBuild) start..., progress: 58%
+4-21-2026 22:41:59 - debug: // ---- build task cocos-service：onAfterBuild ----
+4-21-2026 22:41:59 - debug: // ---- build task cocos-service：onAfterBuild ---- (19ms)
+4-21-2026 22:41:59 - debug: cocos-service:(onAfterBuild) in 19 ms ✓, progress: 60%
+4-21-2026 22:41:59 - debug: adsense-h5g-plugin:(onAfterBuild) start..., progress: 60%
+4-21-2026 22:41:59 - debug: // ---- build task adsense-h5g-plugin：onAfterBuild ----
+4-21-2026 22:41:59 - debug: // ---- build task adsense-h5g-plugin：onAfterBuild ---- (20ms)
+4-21-2026 22:41:59 - debug: adsense-h5g-plugin:(onAfterBuild) in 20 ms ✓, progress: 62%
+4-21-2026 22:41:59 - log: Asset DB is resume!
+4-21-2026 22:41:59 - debug: builder:build-project-total (101258ms)
+4-21-2026 22:41:59 - debug: build task(android) in 101258!
+4-21-2026 22:41:59 - debug: [Build Memory track]: builder:build-project-total start:235.39MB, end 233.29MB, increase: -2150.23KB
+4-21-2026 22:41:59 - debug: ================================ build Task (android) Finished in (1 min 41 s)ms ================================
+4-22-2026 01:11:09 - debug: // ---- builder:run-build-stage-make ----
+4-22-2026 01:11:09 - debug: Use build file cocos.compile.config.json in root(D:\cocos_projects\android)
+4-22-2026 01:11:09 - log: [task:make]: init options success, 10%
+4-22-2026 01:11:09 - debug: init options success, progress: 10%
+4-22-2026 01:11:09 - log: [task:make]: native:(onBeforeMake) start..., 10%
+4-22-2026 01:11:09 - debug: native:(onBeforeMake) start..., progress: 10%
+4-22-2026 01:11:09 - debug: // ---- build task native：onBeforeMake ----
+4-22-2026 01:11:09 - debug: // ---- build task native：onBeforeMake ---- (14ms)
+4-22-2026 01:11:09 - log: [task:make]: native:(onBeforeMake) in 14 ms ✓, 23.333333333333332%
+4-22-2026 01:11:09 - debug: native:(onBeforeMake) in 14 ms ✓, progress: 23%
+4-22-2026 01:11:09 - log: [task:make]: native:(make) start..., 23.333333333333332%
+4-22-2026 01:11:09 - debug: native:(make) start..., progress: 23%
+4-22-2026 01:11:09 - debug: // ---- build task native：make ----
+4-22-2026 01:11:09 - log: Update JAVA_HOME to C:\Java\jdk-11.0.29+7
+4-22-2026 01:11:09 - log: Add JAVA_HOME/bin to PATH
+4-22-2026 01:11:09 - log: [runCmd]: gradlew.bat Lottery:assembleRelease
+4-22-2026 01:11:09 - log: [runCmd gradlew.bat] 
+4-22-2026 01:11:09 - log: [runCmd gradlew.bat] ERROR: JAVA_HOME is set to an invalid directory: C:\Java\jdk-11.0.29+7
+4-22-2026 01:11:09 - log: [runCmd gradlew.bat] 
+4-22-2026 01:11:09 - log: [runCmd gradlew.bat] Please set the JAVA_HOME variable in your environment to match the
+4-22-2026 01:11:09 - log: [runCmd gradlew.bat] location of your Java installation.
+4-22-2026 01:11:09 - log: [task:make]: Run build plugin native : make failed!, 36.66666666666667%
+4-22-2026 01:11:09 - error: Run build plugin native : make failed!, progress: 37%
+4-22-2026 01:11:09 - log: [task:make]: failed to exec gradlew.bat Lottery:assembleRelease, 50%
+4-22-2026 01:11:09 - debug: failed to exec gradlew.bat Lottery:assembleRelease, progress: 50%
+4-22-2026 01:11:09 - debug: // ---- builder:run-build-stage-make ---- (139ms)
+4-22-2026 01:11:09 - debug: [Build Memory track]: builder:build-stage-total make start:238.60MB, end 238.50MB, increase: -101.88KB
+4-22-2026 01:11:09 - error: Run build stage[make] in package D:\cocos_projects\android failed!
+4-22-2026 01:11:09 - error: failed to exec gradlew.bat Lottery:assembleRelease
+4-22-2026 01:11:13 - debug: // ---- builder:run-build-stage-run ----
+4-22-2026 01:11:13 - debug: Use build file cocos.compile.config.json in root(D:\cocos_projects\android)
+4-22-2026 01:11:13 - log: [task:run]: init options success, 10%
+4-22-2026 01:11:13 - debug: init options success, progress: 10%
+4-22-2026 01:11:13 - log: [task:run]: native:(run) start..., 10%
+4-22-2026 01:11:13 - debug: native:(run) start..., progress: 10%
+4-22-2026 01:11:13 - debug: // ---- build task native：run ----
+4-22-2026 01:11:13 - log: [task:run]: Run build plugin native : run failed!, 23.333333333333332%
+4-22-2026 01:11:13 - error: Run build plugin native : run failed!, progress: 23%
+4-22-2026 01:11:13 - log: [task:run]: Error: can not find apk at D:\cocos_projects\android\proj\build\Lottery\outputs\apk\release\Lottery-release.apk, 36.66666666666667%
+4-22-2026 01:11:13 - debug: Error: can not find apk at D:\cocos_projects\android\proj\build\Lottery\outputs\apk\release\Lottery-release.apk, progress: 37%
+4-22-2026 01:11:13 - debug: // ---- builder:run-build-stage-run ---- (26ms)
+4-22-2026 01:11:13 - debug: [Build Memory track]: builder:build-stage-total run start:238.68MB, end 238.27MB, increase: -421.54KB
+4-22-2026 01:11:13 - error: Run build stage[run] in package D:\cocos_projects\android failed!
+4-22-2026 01:11:13 - error: Error: can not find apk at D:\cocos_projects\android\proj\build\Lottery\outputs\apk\release\Lottery-release.apk    at AndroidPackTool.install (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\scripts\native-pack-tool\source\platforms\android.ts:518:19)    at AndroidPackTool.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\scripts\native-pack-tool\source\platforms\android.ts:488:24)    at NativePackToolManager.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\scripts\native-pack-tool\source\base\manager.ts:110:20)    at PackToolHandler.runTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\native\dist\builder\native-utils\index.ccc:1:3107)    at BuildStageTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\native\dist\builder\hooks.ccc:1:6090)    at BuildStageTask.handleHook (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\stage-task-manager.ccc:1:1799)    at BuildStageTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1233)    at BuildStageTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\stage-task-manager.ccc:1:1556)    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:8622)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:18 - debug: // ---- builder:run-build-stage-make ----
+4-22-2026 01:11:18 - debug: Use build file cocos.compile.config.json in root(D:\cocos_projects\android)
+4-22-2026 01:11:18 - log: [task:make]: init options success, 10%
+4-22-2026 01:11:18 - debug: init options success, progress: 10%
+4-22-2026 01:11:18 - log: [task:make]: native:(onBeforeMake) start..., 10%
+4-22-2026 01:11:18 - debug: native:(onBeforeMake) start..., progress: 10%
+4-22-2026 01:11:18 - debug: // ---- build task native：onBeforeMake ----
+4-22-2026 01:11:18 - debug: // ---- build task native：onBeforeMake ---- (12ms)
+4-22-2026 01:11:18 - log: [task:make]: native:(onBeforeMake) in 12 ms ✓, 23.333333333333332%
+4-22-2026 01:11:18 - debug: native:(onBeforeMake) in 12 ms ✓, progress: 23%
+4-22-2026 01:11:18 - log: [task:make]: native:(make) start..., 23.333333333333332%
+4-22-2026 01:11:18 - debug: native:(make) start..., progress: 23%
+4-22-2026 01:11:18 - debug: // ---- build task native：make ----
+4-22-2026 01:11:18 - log: [runCmd]: gradlew.bat Lottery:assembleRelease
+4-22-2026 01:11:18 - log: [runCmd gradlew.bat] 
+4-22-2026 01:11:18 - log: [runCmd gradlew.bat] ERROR: JAVA_HOME is set to an invalid directory: C:\Java\jdk-11.0.29+7
+4-22-2026 01:11:18 - log: [runCmd gradlew.bat] 
+4-22-2026 01:11:18 - log: [runCmd gradlew.bat] Please set the JAVA_HOME variable in your environment to match the
+4-22-2026 01:11:18 - log: [runCmd gradlew.bat] location of your Java installation.
+4-22-2026 01:11:18 - log: [task:make]: Run build plugin native : make failed!, 36.66666666666667%
+4-22-2026 01:11:18 - error: Run build plugin native : make failed!, progress: 37%
+4-22-2026 01:11:18 - log: [task:make]: failed to exec gradlew.bat Lottery:assembleRelease, 50%
+4-22-2026 01:11:18 - debug: failed to exec gradlew.bat Lottery:assembleRelease, progress: 50%
+4-22-2026 01:11:18 - debug: // ---- builder:run-build-stage-make ---- (65ms)
+4-22-2026 01:11:18 - debug: [Build Memory track]: builder:build-stage-total make start:238.69MB, end 238.82MB, increase: 131.11KB
+4-22-2026 01:11:18 - error: Run build stage[make] in package D:\cocos_projects\android failed!
+4-22-2026 01:11:18 - error: failed to exec gradlew.bat Lottery:assembleRelease
+4-22-2026 01:11:32 - debug: =================================== build Task (android) Start ================================
+4-22-2026 01:11:32 - debug: Start build task, options:{"name":"Lottery","server":"","engineModulesConfigKey":"defaultConfig","platform":"android","buildPath":"D:\\cocos_projects","debug":false,"buildMode":"normal","mangleProperties":false,"md5Cache":false,"skipCompressTexture":false,"sourceMaps":false,"overwriteProjectSettings":{"macroConfig":{"cleanupImageCache":"inherit-project-setting"},"includeModules":{"physics":"inherit-project-setting","physics-2d":"inherit-project-setting","gfx-webgl2":"off"}},"nativeCodeBundleMode":"wasm","polyfills":{"asyncFunctions":false},"experimentalEraseModules":false,"startSceneAssetBundle":false,"bundleConfigs":[],"inlineEnum":true,"useBuiltinServer":false,"md5CacheOptions":{"excludes":[],"includes":[],"replaceOnly":[],"handleTemplateMd5Link":true},"mainBundleIsRemote":false,"mainBundleCompressionType":"merge_dep","useSplashScreen":true,"bundleCommonChunk":false,"packAutoAtlas":true,"startScene":"6603d72c-4573-46c1-b2ef-cffecbdecec0","outputName":"android","taskName":"android","scenes":[{"url":"db://assets/scenes/MainScene.scene","uuid":"6603d72c-4573-46c1-b2ef-cffecbdecec0"},{"url":"db://assets/scenes/RocketCrashGameScene.scene","uuid":"a34710b3-3e35-4fe8-99d7-7e3350c648d2"}],"wasmCompressionMode":false,"binGroupConfig":{"threshold":16,"enable":false},"packages":{"android":{"packageName":"com.yourcompany.mygame","resizeableActivity":true,"maxAspectRatio":"2.4","orientation":{"portrait":false,"upsideDown":false,"landscapeRight":true,"landscapeLeft":true},"apiLevel":23,"appABIs":["arm64-v8a"],"useDebugKeystore":true,"keystorePath":"","keystorePassword":"","keystoreAlias":"","keystoreAliasPassword":"","appBundle":false,"androidInstant":false,"inputSDK":false,"isSoFileCompressed":true,"remoteUrl":"","sdkPath":"","ndkPath":"","javaHome":"","javaPath":"","renderBackEnd":{"vulkan":false,"gles3":true,"gles2":true},"swappy":false,"__version__":"1.0.1"},"native":{"encrypted":false,"xxteaKey":"cdrStDWj9JBb/Dt7","compressZip":false,"JobSystem":"none","__version__":"1.0.2"}},"__version__":"1.3.9","logDest":"project://temp/builder/log/android4-21-2026 22-40.log"}
+4-22-2026 01:11:32 - debug: Build with Cocos Creator 3.8.8
+4-22-2026 01:11:32 - debug: native:(onBeforeBuild) start..., progress: 0%
+4-22-2026 01:11:32 - debug: // ---- build task native：onBeforeBuild ----
+4-22-2026 01:11:32 - debug: // ---- build task native：onBeforeBuild ---- (13ms)
+4-22-2026 01:11:32 - debug: native:(onBeforeBuild) in 13 ms ✓, progress: 2%
+4-22-2026 01:11:32 - debug: cocos-service:(onBeforeBuild) start..., progress: 2%
+4-22-2026 01:11:32 - debug: // ---- build task cocos-service：onBeforeBuild ----
+4-22-2026 01:11:32 - debug: // ---- build task cocos-service：onBeforeBuild ---- (25ms)
+4-22-2026 01:11:32 - debug: cocos-service:(onBeforeBuild) in 25 ms ✓, progress: 4%
+4-22-2026 01:11:32 - debug: scene:(onBeforeBuild) start..., progress: 4%
+4-22-2026 01:11:32 - debug: // ---- build task scene：onBeforeBuild ----
+4-22-2026 01:11:32 - debug: // ---- build task scene：onBeforeBuild ---- (30ms)
+4-22-2026 01:11:32 - debug: scene:(onBeforeBuild) in 30 ms ✓, progress: 5%
+4-22-2026 01:11:32 - debug: Start lock asset db..., progress: 5%
+4-22-2026 01:11:32 - log: Asset DB is paused with build!
+4-22-2026 01:11:32 - debug: Query all assets info in project
+4-22-2026 01:11:33 - warn: 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+4-22-2026 01:11:33 - debug: init custom config: keepNodeUuid: false, useCache: true
+4-22-2026 01:11:33 - debug: native:(onAfterInit) start..., progress: 5%
+4-22-2026 01:11:33 - debug: // ---- build task native：onAfterInit ----
+4-22-2026 01:11:33 - debug: Native engine root:C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\native
+4-22-2026 01:11:33 - debug: // ---- build task native：onAfterInit ---- (48ms)
+4-22-2026 01:11:33 - debug: native:(onAfterInit) in 48 ms ✓, progress: 7%
+4-22-2026 01:11:33 - debug: android:(onAfterInit) start..., progress: 7%
+4-22-2026 01:11:33 - debug: // ---- build task android：onAfterInit ----
+4-22-2026 01:11:33 - error: Error: ENOENT: no such file or directory, stat 'C:\Java\jdk-11.0.29+7'    at statSync (node:fs:1665:25)    at Object.t.statSync (node:electron/js2c/node_init:2:5397)    at C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\node_modules\graceful-fs\polyfills.js:308:16    at generateOptions (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\android\dist\builder\hooks.ccc:1:849)    at BuildTask.onAfterInit (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\android\dist\builder\hooks.ccc:1:2367)    at BuildTask.handleHook (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:14094)    at BuildTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1233)    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3903)    at build (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4763)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:33 - debug: // ---- build task android：onAfterInit ---- (29ms)
+4-22-2026 01:11:33 - debug: android:(onAfterInit) in 29 ms ✓, progress: 9%
+4-22-2026 01:11:33 - debug: cocos-service:(onAfterInit) start..., progress: 9%
+4-22-2026 01:11:33 - debug: // ---- build task cocos-service：onAfterInit ----
+4-22-2026 01:11:33 - debug: // ---- build task cocos-service：onAfterInit ---- (21ms)
+4-22-2026 01:11:33 - debug: cocos-service:(onAfterInit) in 21 ms ✓, progress: 11%
+4-22-2026 01:11:33 - debug: Skip compress image, progress: 0%
+4-22-2026 01:11:33 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 11%
+4-22-2026 01:11:33 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 0%
+4-22-2026 01:11:33 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ----
+4-22-2026 01:11:33 - debug: [adsense-h5g-plugin] remove script success
+4-22-2026 01:11:33 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ---- (22ms)
+4-22-2026 01:11:33 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 22 ms ✓, progress: 11%
+4-22-2026 01:11:33 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 22 ms ✓, progress: 7%
+4-22-2026 01:11:33 - debug: Init all bundles start..., progress: 11%
+4-22-2026 01:11:33 - debug: Init all bundles start..., progress: 7%
+4-22-2026 01:11:33 - debug: Num of bundles: 2..., progress: 11%
+4-22-2026 01:11:33 - debug: Num of bundles: 2..., progress: 7%
+4-22-2026 01:11:33 - debug: native:(onAfterBundleInit) start..., progress: 11%
+4-22-2026 01:11:33 - debug: native:(onAfterBundleInit) start..., progress: 7%
+4-22-2026 01:11:33 - debug: // ---- build task native：onAfterBundleInit ----
+4-22-2026 01:11:33 - debug: // ---- build task native：onAfterBundleInit ---- (34ms)
+4-22-2026 01:11:33 - debug: native:(onAfterBundleInit) in 34 ms ✓, progress: 11%
+4-22-2026 01:11:33 - debug: native:(onAfterBundleInit) in 34 ms ✓, progress: 13%
+4-22-2026 01:11:33 - debug: android:(onAfterBundleInit) start..., progress: 11%
+4-22-2026 01:11:33 - debug: android:(onAfterBundleInit) start..., progress: 13%
+4-22-2026 01:11:33 - debug: // ---- build task android：onAfterBundleInit ----
+4-22-2026 01:11:33 - debug: // ---- build task android：onAfterBundleInit ---- (19ms)
+4-22-2026 01:11:33 - debug: android:(onAfterBundleInit) in 19 ms ✓, progress: 11%
+4-22-2026 01:11:33 - debug: android:(onAfterBundleInit) in 19 ms ✓, progress: 20%
+4-22-2026 01:11:33 - debug: Query asset bundle start, progress: 11%
+4-22-2026 01:11:33 - debug: // ---- build task Query asset bundle ----
+4-22-2026 01:11:33 - debug: Init bundle root assets start..., progress: 11%
+4-22-2026 01:11:33 - debug: Init bundle root assets start..., progress: 20%
+4-22-2026 01:11:33 - debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+4-22-2026 01:11:33 - debug:   Number of all scenes: 2
+4-22-2026 01:11:33 - debug:   Number of all scripts: 16
+4-22-2026 01:11:33 - debug:   Number of other assets: 341
+4-22-2026 01:11:33 - debug: Init bundle root assets success..., progress: 11%
+4-22-2026 01:11:33 - debug: Init bundle root assets success..., progress: 20%
+4-22-2026 01:11:33 - debug: reload all scripts.
+4-22-2026 01:11:33 - debug: [[Executor]] reload before lock
+4-22-2026 01:11:33 - debug: Set detail map pack:///resolution-detail-map.json: {}
+4-22-2026 01:11:33 - groupCollapsed: Invalidate all modules
+4-22-2026 01:11:33 - debug: Unregister BuiltinPipelineSettings
+4-22-2026 01:11:33 - debug: Unregister BuiltinPipelinePassBuilder
+4-22-2026 01:11:33 - debug: Unregister BuiltinDepthOfFieldPass
+4-22-2026 01:11:33 - debug: Unregister DebugViewRuntimeControl
+4-22-2026 01:11:33 - debug: Unregister BetPanel
+4-22-2026 01:11:33 - debug: Unregister CrashList
+4-22-2026 01:11:33 - debug: Unregister Grid
+4-22-2026 01:11:33 - debug: Unregister GridGroup
+4-22-2026 01:11:33 - debug: Unregister MainMenu_js
+4-22-2026 01:11:33 - debug: Unregister RocketLoadingSpinner
+4-22-2026 01:11:33 - debug: Unregister UserBalance
+4-22-2026 01:11:33 - debug: Unregister RocketCrashGame
+4-22-2026 01:11:33 - debug: Unregister UsersBetList
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/50/50ec684ab28702df18cf262b25c26ec6d899c3a5.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/e2/e2831fde95d58c09916d0f882742b7597544b8d1.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/fd/fd74c742a972dbbcd3691d204a338b19a4515b62.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/7d/7dd5f1b51da4ae6cb44c6f9d41d8fc719b109223.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/b1/b18130d786bcadd1d0cb653401afdf2ede79b799.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/62/621a159ce4a7bac550092546e00c97e12458f12b.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/35/35ae4ae017d5fee27722fc728cc9e8d75005e31f.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/9d/9dd03fab75d75a691a5e9d081291e7f55df75dd1.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/d7/d7592f2b51638970ee7798a75944745369ff29fc.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/ea/ea0f315369d5505a812d064e158056a1d5656d17.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/8a/8a60d7ba3b91f834f7f09928e821768b76ec8569.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/f5/f5d2ea6b019eb433750b98268158e0ce2f82dce7.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/59/59c6b20bb7ba4574a6cb5207b776be5db7e15eb0.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/3f/3ff310c117c59ce6b2e444492da90a36edea5a25.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/5c/5c32372867dc61a34ef0a821212e9027f6e15211.js'
+4-22-2026 01:11:33 - debug: Invalidating 'pack:///chunks/78/7893574a1f53206d11233bf140d7c9bc51625bf6.js'
+4-22-2026 01:11:33 - groupEnd: Invalidate all modules
+4-22-2026 01:11:33 - groupCollapsed: Imports all modules
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/7d/7dd5f1b51da4ae6cb44c6f9d41d8fc719b109223.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register BuiltinPipelineSettings
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/e2/e2831fde95d58c09916d0f882742b7597544b8d1.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register BuiltinPipelinePassBuilder
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/b1/b18130d786bcadd1d0cb653401afdf2ede79b799.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/fd/fd74c742a972dbbcd3691d204a338b19a4515b62.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register BuiltinDepthOfFieldPass
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/50/50ec684ab28702df18cf262b25c26ec6d899c3a5.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register DebugViewRuntimeControl
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/62/621a159ce4a7bac550092546e00c97e12458f12b.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register BetPanel
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/35/35ae4ae017d5fee27722fc728cc9e8d75005e31f.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register CrashList
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/9d/9dd03fab75d75a691a5e9d081291e7f55df75dd1.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register Grid
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/d7/d7592f2b51638970ee7798a75944745369ff29fc.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register GridGroup
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/ea/ea0f315369d5505a812d064e158056a1d5656d17.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register MainMenu_js
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/8a/8a60d7ba3b91f834f7f09928e821768b76ec8569.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register RocketLoadingSpinner
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/3f/3ff310c117c59ce6b2e444492da90a36edea5a25.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/59/59c6b20bb7ba4574a6cb5207b776be5db7e15eb0.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register UserBalance
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/5c/5c32372867dc61a34ef0a821212e9027f6e15211.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register RocketCrashGame
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/f5/f5d2ea6b019eb433750b98268158e0ce2f82dce7.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Register UsersBetList
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/78/7893574a1f53206d11233bf140d7c9bc51625bf6.js" loaded.
+4-22-2026 01:11:33 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+4-22-2026 01:11:33 - groupEnd: Imports all modules
+4-22-2026 01:11:33 - debug: [[Executor]] after unlock
+4-22-2026 01:11:33 - debug: Incremental keys: 
+4-22-2026 01:11:33 - debug: Init bundle share assets start..., progress: 11%
+4-22-2026 01:11:33 - debug: Init bundle share assets start..., progress: 20%
+4-22-2026 01:11:33 - debug: Init bundle share assets success..., progress: 11%
+4-22-2026 01:11:33 - debug: Init bundle share assets success..., progress: 20%
+4-22-2026 01:11:33 - debug: handle json group in bundle internal
+4-22-2026 01:11:33 - debug: handle json group in bundle internal success
+4-22-2026 01:11:33 - debug: handle json group in bundle main
+4-22-2026 01:11:33 - debug: init image compress task 0 in bundle internal
+4-22-2026 01:11:33 - debug: handle json group in bundle main success
+4-22-2026 01:11:33 - debug: init image compress task 0 in bundle main
+4-22-2026 01:11:33 - debug: // ---- build task Query asset bundle ---- (115ms)
+4-22-2026 01:11:33 - log: run build task Query asset bundle success in 115 ms√, progress: 16%
+4-22-2026 01:11:33 - debug: [Build Memory track]: Query asset bundle start:240.60MB, end 241.97MB, increase: 1.38MB
+4-22-2026 01:11:33 - debug: Query asset bundle start, progress: 16%
+4-22-2026 01:11:33 - debug: // ---- build task Query asset bundle ----
+4-22-2026 01:11:33 - debug: // ---- build task Query asset bundle ---- (21ms)
+4-22-2026 01:11:33 - log: run build task Query asset bundle success in 21 ms√, progress: 21%
+4-22-2026 01:11:33 - debug: [Build Memory track]: Query asset bundle start:242.01MB, end 242.15MB, increase: 151.59KB
+4-22-2026 01:11:33 - debug: native:(onAfterBundleDataTask) start..., progress: 21%
+4-22-2026 01:11:33 - debug: native:(onAfterBundleDataTask) start..., progress: 20%
+4-22-2026 01:11:33 - debug: // ---- build task native：onAfterBundleDataTask ----
+4-22-2026 01:11:33 - debug: // ---- build task native：onAfterBundleDataTask ---- (18ms)
+4-22-2026 01:11:33 - debug: native:(onAfterBundleDataTask) in 18 ms ✓, progress: 21%
+4-22-2026 01:11:33 - debug: native:(onAfterBundleDataTask) in 18 ms ✓, progress: 27%
+4-22-2026 01:11:33 - debug: Build script start, progress: 21%
+4-22-2026 01:11:33 - debug: // ---- build task Build script ----
+4-22-2026 01:11:33 - log: [buildPolyfillsCommand]enter sub process 16844, 9229, see: chrome://inspect/#devices
+4-22-2026 01:11:35 - log: [buildPolyfillsCommand]Caught exception during build core-js: WebpackOptionsValidationError: Invalid configuration object. Webpack has been initialised using a configuration object that does not match the API schema. - configuration.entry should be an non-empty array.   -> A non-empty array of non-empty stringsThis may indicates the core-js polyfill is not necessary. See https://github.com/zloirock/core-js/issues/822
+4-22-2026 01:11:35 - debug: execute-script-end with buildPolyfillsCommand 1964ms
+4-22-2026 01:11:35 - debug: Generate systemJs..., progress: 21%
+4-22-2026 01:11:37 - log: The asset database is locked, asset operations(refresh) will delay response, please wait a moment.
+4-22-2026 01:11:38 - debug: execute-script-end with buildSystemJsCommand 3677ms
+4-22-2026 01:11:38 - debug: Build project script start..., progress: 21%
+4-22-2026 01:11:38 - debug: Build project script start..., progress: 27%

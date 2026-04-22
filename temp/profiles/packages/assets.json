@@ -1,0 +1,17 @@
+{
+  "state": {
+    "expandUuids": [
+      "db://assets",
+      "e8efea4b-c5a8-407a-bc2f-45b4bf0f16e9",
+      "20835ba4-6145-4fbc-a58a-051ce700aa3e",
+      "0138f626-ed40-4605-9404-31e966cf14b9",
+      "db://internal",
+      "99e75eab-2f75-4987-865f-db3fc1d0f71e",
+      "24c419ea-63a8-4ea1-a9d0-7fc469489bbc",
+      "3e56704c-6c2b-42cc-b76c-7f9ff4ac2084",
+      "3e5c4325-ce29-4744-83b9-f1080eb5f902",
+      "de5bb1f0-4cbf-4ca8-9ef3-3459ea4e7472"
+    ],
+    "sortType": "name"
+  }
+}

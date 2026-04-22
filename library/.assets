@@ -1,0 +1,32 @@
+{
+    "version": "1.0.1",
+    "data": {
+        "paths": [
+            "images",
+            "scenes",
+            "scripts",
+            "scripts\\BetPanel.ts",
+            "scripts\\CrashList.ts",
+            "scripts\\Grid.ts",
+            "scripts\\GridGroup.ts",
+            "scripts\\MainMenu.ts",
+            "scripts\\RocketCrashGame.ts",
+            "scripts\\RocketLoadingSpinner.ts",
+            "scripts\\SocketManager.ts",
+            "scripts\\UserBalance.ts",
+            "scripts\\UsersBetList.ts",
+            "images\\background.png",
+            "images\\border.png",
+            "images\\check.png",
+            "images\\explosion.png",
+            "images\\fire3.png",
+            "images\\pending.png",
+            "images\\preview.jpg",
+            "images\\rocket.png",
+            "images\\rocket_2.png",
+            "images\\rocket_scene_bg.jpg",
+            "scenes\\MainScene.scene",
+            "scenes\\RocketCrashGameScene.scene"
+        ]
+    }
+}

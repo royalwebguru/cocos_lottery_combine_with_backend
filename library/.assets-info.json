@@ -1,0 +1,181 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "scripts.meta": {
+      "time": 1771264400342.7156
+    },
+    "scripts": {
+      "time": 1772200936761.8877,
+      "uuid": "e8efea4b-c5a8-407a-bc2f-45b4bf0f16e9"
+    },
+    "scenes.meta": {
+      "time": 1771266363054.2893
+    },
+    "scenes": {
+      "time": 1771269523142.2063,
+      "uuid": "3e5c4325-ce29-4744-83b9-f1080eb5f902"
+    },
+    "scenes\\MainScene.scene.meta": {
+      "time": 1771266363060.273
+    },
+    "scenes\\MainScene.scene": {
+      "time": 1771268255779.0713,
+      "uuid": "6603d72c-4573-46c1-b2ef-cffecbdecec0"
+    },
+    "scenes\\RocketCrashGameScene.scene.meta": {
+      "time": 1771269523148.1914
+    },
+    "scenes\\RocketCrashGameScene.scene": {
+      "time": 1773320177852.6802,
+      "uuid": "a34710b3-3e35-4fe8-99d7-7e3350c648d2"
+    },
+    "images.meta": {
+      "time": 1771393662584.6082
+    },
+    "images": {
+      "time": 1773191950119.214,
+      "uuid": "99e75eab-2f75-4987-865f-db3fc1d0f71e"
+    },
+    "images\\rocket.png.meta": {
+      "time": 1773191743302.9673
+    },
+    "images\\rocket.png": {
+      "time": 1772631453122.0596,
+      "uuid": "0a7fea4f-042c-426d-9ce8-dd6f7834b031"
+    },
+    "images\\rocket_scene_bg.jpg.meta": {
+      "time": 1771601683373.6326
+    },
+    "images\\rocket_scene_bg.jpg": {
+      "time": 1771600049527.3987,
+      "uuid": "fdc3998f-be87-41b3-9939-2312edd4a106"
+    },
+    "images\\preview.jpg.meta": {
+      "time": 1771600090794.043
+    },
+    "images\\preview.jpg": {
+      "time": 1771600043253.2017,
+      "uuid": "56dc94d8-fc21-43d8-bf45-dbfc2159f14f"
+    },
+    "scripts\\CrashList.ts.meta": {
+      "time": 1771605597663.238
+    },
+    "scripts\\CrashList.ts": {
+      "time": 1772006967658.1118,
+      "uuid": "9996a74a-1231-4336-9ab2-ff0b4aed0587"
+    },
+    "scripts\\Grid.ts.meta": {
+      "time": 1771604636234.0425
+    },
+    "scripts\\Grid.ts": {
+      "time": 1771736261867.9927,
+      "uuid": "29869f79-5edc-4258-9ee8-116dd3b73ad8"
+    },
+    "scripts\\MainMenu.ts.meta": {
+      "time": 1771265278570.9045
+    },
+    "scripts\\MainMenu.ts": {
+      "time": 1771605662045.398,
+      "uuid": "df6fe377-6a0e-48e8-9939-eda2f6eca933"
+    },
+    "scripts\\RocketCrashGame.ts.meta": {
+      "time": 1771265199137.7297
+    },
+    "scripts\\RocketCrashGame.ts": {
+      "time": 1773423474906.912,
+      "uuid": "37e64eb3-76d4-41f2-acb4-989901699dfc"
+    },
+    "scripts\\RocketLoadingSpinner.ts.meta": {
+      "time": 1771517936918.4785
+    },
+    "scripts\\RocketLoadingSpinner.ts": {
+      "time": 1772194185883.0828,
+      "uuid": "1686bd36-b0a1-4636-805c-d8195b98bbd1"
+    },
+    "scripts\\GridGroup.ts.meta": {
+      "time": 1771609176426.4639
+    },
+    "scripts\\GridGroup.ts": {
+      "time": 1771735328508.1704,
+      "uuid": "6bd20e65-a92b-4efd-afa2-8d6589585062"
+    },
+    "scripts\\UsersBetList.ts.meta": {
+      "time": 1771834457820.9978
+    },
+    "scripts\\UsersBetList.ts": {
+      "time": 1771841830461.5059,
+      "uuid": "8ed21919-9eaa-4f29-8815-373a451591cc"
+    },
+    "images\\check.png.meta": {
+      "time": 1771841644405.0933
+    },
+    "images\\explosion.png.meta": {
+      "time": 1771841644407.0881
+    },
+    "images\\pending.png.meta": {
+      "time": 1771841644394.1216
+    },
+    "images\\pending.png": {
+      "time": 1771841618976.819,
+      "uuid": "87122a33-19e7-4c73-bb4c-82194d3cb486"
+    },
+    "images\\check.png": {
+      "time": 1771841386760.1455,
+      "uuid": "458df9e4-2822-4b8d-8eea-7f9dfe6f1157"
+    },
+    "images\\explosion.png": {
+      "time": 1771841573834.035,
+      "uuid": "ff1c695a-b06a-4f14-9ced-6714a062abfa"
+    },
+    "images\\background.png.meta": {
+      "time": 1771855891219.095
+    },
+    "images\\background.png": {
+      "time": 1703782724000,
+      "uuid": "9a6b1e0c-7bce-436b-86c4-a7f718732c36"
+    },
+    "images\\border.png.meta": {
+      "time": 1771857005341.0708
+    },
+    "images\\border.png": {
+      "time": 1771856882616.5166,
+      "uuid": "8a121c2d-f24e-458e-9cad-4374946617b2"
+    },
+    "scripts\\BetPanel.ts.meta": {
+      "time": 1771982424493.2952
+    },
+    "scripts\\BetPanel.ts": {
+      "time": 1775654721787.302,
+      "uuid": "c1831eb1-6817-4dca-a00b-d38be465881e"
+    },
+    "scripts\\SocketManager.ts.meta": {
+      "time": 1772036483401.9534
+    },
+    "scripts\\SocketManager.ts": {
+      "time": 1773345477995.6294,
+      "uuid": "5567416a-ec28-4ebd-b14d-45dd7e86b0d8"
+    },
+    "scripts\\UserBalance.ts.meta": {
+      "time": 1772200936764.8772
+    },
+    "scripts\\UserBalance.ts": {
+      "time": 1773349279047.7798,
+      "uuid": "274abb1e-db6b-470e-bf27-0b5dfd0db79b"
+    },
+    "images\\rocket_2.png.meta": {
+      "time": 1773191743306.959
+    },
+    "images\\rocket_2.png": {
+      "time": 1771507881725.091,
+      "uuid": "f8d5c34a-527b-4f83-8604-1870183fe47d"
+    },
+    "images\\fire3.png.meta": {
+      "time": 1773191950140.0476
+    },
+    "images\\fire3.png": {
+      "time": 1772631096312.2324,
+      "uuid": "de5bb1f0-4cbf-4ca8-9ef3-3459ea4e7472"
+    }
+  },
+  "missing": {}
+}

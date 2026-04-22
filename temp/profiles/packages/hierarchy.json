@@ -1,0 +1,81 @@
+{
+  "14126c99-06ce-4a80-a45d-5ca41a47d6e2": {
+    "assetUuid": "14126c99-06ce-4a80-a45d-5ca41a47d6e2",
+    "animationUuid": "",
+    "expandLevels": [
+      "0"
+    ]
+  },
+  "ef47d80e-58a0-4789-a7a8-467495c2ae2c": {
+    "assetUuid": "ef47d80e-58a0-4789-a7a8-467495c2ae2c",
+    "animationUuid": "",
+    "expandLevels": [
+      "0"
+    ]
+  },
+  "f9828d7e-eafa-4f89-a8c6-1945eb4e9bb1": {
+    "assetUuid": "f9828d7e-eafa-4f89-a8c6-1945eb4e9bb1",
+    "animationUuid": "",
+    "expandLevels": [
+      "0",
+      "0_0"
+    ]
+  },
+  "6603d72c-4573-46c1-b2ef-cffecbdecec0": {
+    "assetUuid": "6603d72c-4573-46c1-b2ef-cffecbdecec0",
+    "animationUuid": "",
+    "expandLevels": [
+      "0",
+      "0_0",
+      "0_0_0",
+      "0_0_1"
+    ]
+  },
+  "47cbfcea-e2e2-4399-89d0-9384eb2dc8e7": {
+    "assetUuid": "47cbfcea-e2e2-4399-89d0-9384eb2dc8e7",
+    "animationUuid": "",
+    "expandLevels": [
+      "0"
+    ]
+  },
+  "a34710b3-3e35-4fe8-99d7-7e3350c648d2": {
+    "assetUuid": "a34710b3-3e35-4fe8-99d7-7e3350c648d2",
+    "animationUuid": "",
+    "expandLevels": [
+      "0",
+      "0_0",
+      "0_0_1",
+      "0_0_2",
+      "0_0_2_0",
+      "0_0_2_0_0",
+      "0_0_2_0_0_0",
+      "0_0_2_0_0_1",
+      "0_0_2_0_0_1_0",
+      "0_0_2_1",
+      "0_0_2_1_0",
+      "0_0_2_1_0_1",
+      "0_0_2_1_0_1_2",
+      "0_0_2_1_0_1_3",
+      "0_0_2_1_0_2",
+      "0_0_2_1_0_3",
+      "0_0_2_1_0_3_0",
+      "0_0_2_1_0_3_1",
+      "0_0_4",
+      "0_0_4_0",
+      "0_0_4_1",
+      "0_0_4_1_0",
+      "0_0_4_1_1",
+      "0_0_4_1_2",
+      "0_0_4_2",
+      "0_0_4_2_1",
+      "0_1"
+    ]
+  },
+  "a12664c8-fe97-49a4-b5e6-a82a366e7e9f": {
+    "assetUuid": "a12664c8-fe97-49a4-b5e6-a82a366e7e9f",
+    "animationUuid": "",
+    "expandLevels": [
+      "0_0"
+    ]
+  }
+}

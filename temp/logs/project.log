@@ -1,0 +1,166 @@
+4-21-2026 22:12:10 - warn: Request timeout, aborting...
+4-21-2026 22:12:10 - warn: Failed to connect to login server: socket hang up
+4-21-2026 22:12:17 - warn: Request timeout, aborting...
+4-21-2026 22:12:17 - warn: Failed to connect to login server: socket hang up
+4-21-2026 22:12:23 - warn: Request timeout, aborting...
+4-21-2026 22:12:42 - warn: Failed to connect to login server: socket hang up
+4-21-2026 22:12:43 - log: Load engine in C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine
+4-21-2026 22:12:45 - log: Register native engine in C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\native
+4-21-2026 22:12:46 - log: Request namespace: device-list
+4-21-2026 22:13:26 - warn: Request timeout, aborting...
+4-21-2026 22:13:26 - warn: Failed to connect to login server: socket hang up
+4-21-2026 22:13:47 - log: [Scene] meshopt wasm decoder initialized
+4-21-2026 22:13:47 - log: [Scene] [box2d]:box2d wasm lib loaded.
+4-21-2026 22:13:47 - log: [Scene] [bullet]:bullet wasm lib loaded.
+4-21-2026 22:13:47 - log: [Scene] [PHYSICS]: using builtin.
+4-21-2026 22:13:48 - log: [Scene] Cocos Creator v3.8.8
+4-21-2026 22:13:49 - log: [Scene] Using custom pipeline: Builtin
+4-21-2026 22:13:49 - log: [Scene] [PHYSICS2D]: switch from builtin to box2d.
+4-21-2026 22:15:34 - warn: [Window] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块Error: [Window] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\build\cjs\utils-hoist\instrument\console.js:38:14)
+    at warnModuleFallBack (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\utils.ccc:1:3336)
+    at VueComponent.refreshEngineConfig (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\panels\components\settings\index.ccc:1:17919)
+    at async VueComponent.mounted (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\panels\components\settings\index.ccc:1:3892)
+4-21-2026 22:15:34 - info: [Window] Download the Vue Devtools extension for a better development experience:
+https://github.com/vuejs/vue-devtools
+4-21-2026 22:15:34 - info: [Window] You are running Vue in development mode.
+Make sure to turn on production mode when deploying for production.
+See more tips at https://vuejs.org/guide/deployment.html
+4-21-2026 22:16:18 - info: [Window] Download the Vue Devtools extension for a better development experience:
+https://github.com/vuejs/vue-devtools
+4-21-2026 22:16:18 - info: [Window] You are running Vue in development mode.
+Make sure to turn on production mode when deploying for production.
+See more tips at https://vuejs.org/guide/deployment.html
+4-21-2026 22:38:33 - warn: [Window] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块Error: [Window] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\build\cjs\utils-hoist\instrument\console.js:38:14)
+    at warnModuleFallBack (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\utils.ccc:1:3336)
+    at VueComponent.refreshEngineConfig (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\panels\components\settings\index.ccc:1:17919)
+    at async VueComponent.mounted (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\panels\components\settings\index.ccc:1:3892)
+4-21-2026 22:38:34 - info: [Window] Download the Vue Devtools extension for a better development experience:
+https://github.com/vuejs/vue-devtools
+4-21-2026 22:38:34 - info: [Window] You are running Vue in development mode.
+Make sure to turn on production mode when deploying for production.
+See more tips at https://vuejs.org/guide/deployment.html
+4-21-2026 22:40:11 - warn: Request timeout, aborting...
+4-21-2026 22:40:11 - warn: Failed to connect to login server: socket hang up
+4-21-2026 22:40:18 - warn: Request timeout, aborting...
+4-21-2026 22:40:18 - warn: Failed to connect to login server: socket hang up
+4-21-2026 22:40:18 - warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块Warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1637)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2358)
+    at warnModuleFallBack (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\utils.ccc:1:3336)
+    at checkProjectSetting (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\common-options-validator.ccc:1:8200)
+    at BuildTask.initOptions (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:9952)
+    at BuildTask.init (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3382)
+    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3885)
+    at build (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4763)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-21-2026 22:40:24 - error: [Assets] ENOENT: no such file or directory, stat 'C:\Java\jdk-11.0.29+7'Error: ENOENT: no such file or directory, stat 'C:\Java\jdk-11.0.29+7'
+    at statSync (node:fs:1665:25)
+    at Object.t.statSync (node:electron/js2c/node_init:2:5397)
+    at C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\node_modules\graceful-fs\polyfills.js:308:16
+    at generateOptions (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\android\dist\builder\hooks.ccc:1:849)
+    at BuildTask.onAfterInit (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\android\dist\builder\hooks.ccc:1:2367)
+    at BuildTask.handleHook (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:14094)
+    at BuildTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1233)
+    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3903)
+    at build (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4763)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:09 - error: [Assets] Run build plugin native : make failed!, progress: 37%Error: [Assets] Run build plugin native : make failed!, progress: 37%
+    at console.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1536)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2258)
+    at BuildStageTask.updateProcess (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:654)
+    at BuildStageTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1458)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at BuildStageTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\stage-task-manager.ccc:1:1556)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:8622)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:09 - error: [Assets] Run build stage[make] in package D:\cocos_projects\android failed!Error: [Assets] Run build stage[make] in package D:\cocos_projects\android failed!
+    at console.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1536)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2258)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:9187)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:09 - error: [Assets] failed to exec gradlew.bat Lottery:assembleReleaseError: [Assets] failed to exec gradlew.bat Lottery:assembleRelease
+    at console.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1536)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2258)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:9354)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:13 - error: [Assets] Run build plugin native : run failed!, progress: 23%Error: [Assets] Run build plugin native : run failed!, progress: 23%
+    at console.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1536)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2258)
+    at BuildStageTask.updateProcess (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:654)
+    at BuildStageTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1458)
+    at BuildStageTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\stage-task-manager.ccc:1:1556)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:8622)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:13 - error: [Assets] Run build stage[run] in package D:\cocos_projects\android failed!Error: [Assets] Run build stage[run] in package D:\cocos_projects\android failed!
+    at console.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1536)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2258)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:9187)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:13 - error: [Assets] can not find apk at D:\cocos_projects\android\proj\build\Lottery\outputs\apk\release\Lottery-release.apkError: can not find apk at D:\cocos_projects\android\proj\build\Lottery\outputs\apk\release\Lottery-release.apk
+    at AndroidPackTool.install (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\scripts\native-pack-tool\source\platforms\android.ts:518:19)
+    at AndroidPackTool.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\scripts\native-pack-tool\source\platforms\android.ts:488:24)
+    at NativePackToolManager.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\scripts\native-pack-tool\source\base\manager.ts:110:20)
+    at PackToolHandler.runTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\native\dist\builder\native-utils\index.ccc:1:3107)
+    at BuildStageTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\native\dist\builder\hooks.ccc:1:6090)
+    at BuildStageTask.handleHook (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\stage-task-manager.ccc:1:1799)
+    at BuildStageTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1233)
+    at BuildStageTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\stage-task-manager.ccc:1:1556)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:8622)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:18 - error: [Assets] Run build plugin native : make failed!, progress: 37%Error: [Assets] Run build plugin native : make failed!, progress: 37%
+    at console.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1536)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2258)
+    at BuildStageTask.updateProcess (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:654)
+    at BuildStageTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1458)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at BuildStageTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\stage-task-manager.ccc:1:1556)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:8622)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:18 - error: [Assets] Run build stage[make] in package D:\cocos_projects\android failed!Error: [Assets] Run build stage[make] in package D:\cocos_projects\android failed!
+    at console.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1536)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2258)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:9187)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:18 - error: [Assets] failed to exec gradlew.bat Lottery:assembleReleaseError: [Assets] failed to exec gradlew.bat Lottery:assembleRelease
+    at console.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1536)
+    at NewConsole.error (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2258)
+    at executeBuildStageTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:9354)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:26 - warn: Request timeout, aborting...
+4-22-2026 01:11:26 - warn: Failed to connect to login server: socket hang up
+4-22-2026 01:11:32 - warn: Request timeout, aborting...
+4-22-2026 01:11:32 - warn: Failed to connect to login server: socket hang up
+4-22-2026 01:11:33 - warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块Warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1637)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2358)
+    at warnModuleFallBack (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\utils.ccc:1:3336)
+    at checkProjectSetting (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\common-options-validator.ccc:1:8200)
+    at BuildTask.initOptions (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:9952)
+    at BuildTask.init (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3382)
+    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3885)
+    at build (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4763)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:33 - error: [Assets] ENOENT: no such file or directory, stat 'C:\Java\jdk-11.0.29+7'Error: ENOENT: no such file or directory, stat 'C:\Java\jdk-11.0.29+7'
+    at statSync (node:fs:1665:25)
+    at Object.t.statSync (node:electron/js2c/node_init:2:5397)
+    at C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\node_modules\graceful-fs\polyfills.js:308:16
+    at generateOptions (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\android\dist\builder\hooks.ccc:1:849)
+    at BuildTask.onAfterInit (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\modules\platform-extensions\extensions\android\dist\builder\hooks.ccc:1:2367)
+    at BuildTask.handleHook (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:14094)
+    at BuildTask.runPluginTask (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\manager\task-base.ccc:1:1233)
+    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3903)
+    at build (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4763)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+4-22-2026 01:11:40 - warn: Waiting a moment, because the current task(1776836418314) is running.

@@ -1,0 +1,15 @@
+{
+  "__version__": "1.0.2",
+  "builder": {
+    "taskOptionsMap": {
+      "1776836418314": {
+        "encrypted": false,
+        "xxteaKey": "cdrStDWj9JBb/Dt7",
+        "compressZip": false,
+        "JobSystem": "none",
+        "__version__": "1.0.2"
+      }
+    },
+    "__version__": "1.3.9"
+  }
+}

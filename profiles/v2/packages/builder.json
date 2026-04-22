@@ -1,0 +1,102 @@
+{
+  "__version__": "1.3.9",
+  "log": {
+    "level": 4
+  },
+  "common": {
+    "binGroupConfig": {
+      "threshold": 16,
+      "enable": false
+    },
+    "polyfills": {
+      "asyncFunctions": true
+    },
+    "buildPath": "D:\\cocos_projects",
+    "outputName": "android",
+    "mainBundleCompressionType": "merge_dep",
+    "platform": "android",
+    "sourceMaps": false,
+    "skipCompressTexture": false,
+    "md5Cache": false,
+    "experimentalEraseModules": false
+  },
+  "BuildTaskManager": {
+    "taskMap": {
+      "1776836418314": {
+        "type": "build",
+        "id": "1776836418314",
+        "progress": 0.2090909090909091,
+        "state": "processing",
+        "stage": "build",
+        "message": "Build project script start...",
+        "detailMessage": "Build project script start..., progress: 27%\r",
+        "options": {
+          "name": "Lottery",
+          "server": "",
+          "engineModulesConfigKey": "defaultConfig",
+          "platform": "android",
+          "buildPath": "D:\\cocos_projects",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            },
+            "includeModules": {
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting",
+              "gfx-webgl2": "off"
+            }
+          },
+          "nativeCodeBundleMode": "wasm",
+          "polyfills": {
+            "asyncFunctions": false
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": true,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "6603d72c-4573-46c1-b2ef-cffecbdecec0",
+          "outputName": "android",
+          "taskName": "android",
+          "scenes": [
+            {
+              "url": "db://assets/scenes/MainScene.scene",
+              "uuid": "6603d72c-4573-46c1-b2ef-cffecbdecec0"
+            },
+            {
+              "url": "db://assets/scenes/RocketCrashGameScene.scene",
+              "uuid": "a34710b3-3e35-4fe8-99d7-7e3350c648d2"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "binGroupConfig": {
+            "threshold": 16,
+            "enable": false
+          },
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/android4-21-2026 22-40.log"
+        },
+        "time": "4-22-2026 01:11:32",
+        "dirty": false
+      }
+    }
+  }
+}

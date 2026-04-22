@@ -1,0 +1,422 @@
+{
+  "e8efea4b-c5a8-407a-bc2f-45b4bf0f16e9": {
+    "url": "db://assets/scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "22006ac3-73e9-42da-9c4d-443532dcb544": {
+    "url": "db://assets/scripts/CrashGame.js.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "37e64eb3-76d4-41f2-acb4-989901699dfc": {
+    "url": "db://assets/scripts/RocketCrashGame.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "df6fe377-6a0e-48e8-9939-eda2f6eca933": {
+    "url": "db://assets/scripts/MainMenu.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "3e5c4325-ce29-4744-83b9-f1080eb5f902": {
+    "url": "db://assets/scenes",
+    "value": {},
+    "versionCode": 1
+  },
+  "6603d72c-4573-46c1-b2ef-cffecbdecec0": {
+    "url": "db://assets/scenes/MainScene.scene",
+    "value": {
+      "depends": [
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941"
+      ],
+      "dependScripts": [
+        "df6fe377-6a0e-48e8-9939-eda2f6eca933"
+      ]
+    },
+    "versionCode": 2
+  },
+  "47cbfcea-e2e2-4399-89d0-9384eb2dc8e7": {
+    "url": "db://assets/scenes/RocketCrashGame.scene",
+    "value": {},
+    "versionCode": 2
+  },
+  "a34710b3-3e35-4fe8-99d7-7e3350c648d2": {
+    "url": "db://assets/scenes/RocketCrashGameScene.scene",
+    "value": {
+      "depends": [
+        "9a6b1e0c-7bce-436b-86c4-a7f718732c36@f9941",
+        "afc47931-f066-46b0-90be-9fe61f213428@f9941",
+        "ffb88a8f-af62-48f4-8f1d-3cb606443a43@f9941",
+        "8a121c2d-f24e-458e-9cad-4374946617b2@f9941",
+        "b730527c-3233-41c2-aaf7-7cdab58f9749@f9941",
+        "87122a33-19e7-4c73-bb4c-82194d3cb486@f9941",
+        "458df9e4-2822-4b8d-8eea-7f9dfe6f1157@f9941",
+        "ff1c695a-b06a-4f14-9ced-6714a062abfa@f9941",
+        "fdc3998f-be87-41b3-9939-2312edd4a106@f9941",
+        "e17b4526-57a2-48d3-acc9-cf09f30aa138",
+        "24c419ea-63a8-4ea1-a9d0-7fc469489bbc@f9941",
+        "0a7fea4f-042c-426d-9ce8-dd6f7834b031@f9941",
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "bd1bcaba-bd7d-4a71-b143-997c882383e4@f9941"
+      ],
+      "dependScripts": [
+        "8ed21919-9eaa-4f29-8815-373a451591cc",
+        "1686bd36-b0a1-4636-805c-d8195b98bbd1",
+        "29869f79-5edc-4258-9ee8-116dd3b73ad8",
+        "9996a74a-1231-4336-9ab2-ff0b4aed0587",
+        "c1831eb1-6817-4dca-a00b-d38be465881e",
+        "274abb1e-db6b-470e-bf27-0b5dfd0db79b",
+        "37e64eb3-76d4-41f2-acb4-989901699dfc"
+      ]
+    },
+    "versionCode": 2
+  },
+  "99e75eab-2f75-4987-865f-db3fc1d0f71e": {
+    "url": "db://assets/images",
+    "value": {},
+    "versionCode": 1
+  },
+  "f1f8da8c-7eb8-4aef-ba1d-099fd63272ab": {
+    "url": "db://assets/images/rocket.jpg",
+    "value": {},
+    "versionCode": 1
+  },
+  "f1f8da8c-7eb8-4aef-ba1d-099fd63272ab@6c48a": {
+    "url": "db://assets/images/rocket.jpg@6c48a",
+    "value": {
+      "depends": [
+        "f1f8da8c-7eb8-4aef-ba1d-099fd63272ab"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f1f8da8c-7eb8-4aef-ba1d-099fd63272ab@f9941": {
+    "url": "db://assets/images/rocket.jpg@f9941",
+    "value": {
+      "depends": [
+        "f1f8da8c-7eb8-4aef-ba1d-099fd63272ab@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0a7fea4f-042c-426d-9ce8-dd6f7834b031": {
+    "url": "db://assets/images/rocket.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0a7fea4f-042c-426d-9ce8-dd6f7834b031@6c48a": {
+    "url": "db://assets/images/rocket.png@6c48a",
+    "value": {
+      "depends": [
+        "0a7fea4f-042c-426d-9ce8-dd6f7834b031"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0a7fea4f-042c-426d-9ce8-dd6f7834b031@f9941": {
+    "url": "db://assets/images/rocket.png@f9941",
+    "value": {
+      "depends": [
+        "0a7fea4f-042c-426d-9ce8-dd6f7834b031@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7043cb04-aab5-4e0a-9d01-e72c88359f33": {
+    "url": "db://assets/scripts/Graph.js.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "fdc3998f-be87-41b3-9939-2312edd4a106": {
+    "url": "db://assets/images/rocket_scene_bg.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fdc3998f-be87-41b3-9939-2312edd4a106@6c48a": {
+    "url": "db://assets/images/rocket_scene_bg.jpg@6c48a",
+    "value": {
+      "depends": [
+        "fdc3998f-be87-41b3-9939-2312edd4a106"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fdc3998f-be87-41b3-9939-2312edd4a106@f9941": {
+    "url": "db://assets/images/rocket_scene_bg.jpg@f9941",
+    "value": {
+      "depends": [
+        "fdc3998f-be87-41b3-9939-2312edd4a106@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1686bd36-b0a1-4636-805c-d8195b98bbd1": {
+    "url": "db://assets/scripts/RocketLoadingSpinner.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "56dc94d8-fc21-43d8-bf45-dbfc2159f14f": {
+    "url": "db://assets/images/preview.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "56dc94d8-fc21-43d8-bf45-dbfc2159f14f@6c48a": {
+    "url": "db://assets/images/preview.jpg@6c48a",
+    "value": {
+      "depends": [
+        "56dc94d8-fc21-43d8-bf45-dbfc2159f14f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "56dc94d8-fc21-43d8-bf45-dbfc2159f14f@f9941": {
+    "url": "db://assets/images/preview.jpg@f9941",
+    "value": {
+      "depends": [
+        "56dc94d8-fc21-43d8-bf45-dbfc2159f14f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "29869f79-5edc-4258-9ee8-116dd3b73ad8": {
+    "url": "db://assets/scripts/Grid.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "9996a74a-1231-4336-9ab2-ff0b4aed0587": {
+    "url": "db://assets/scripts/CrashList.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "6bd20e65-a92b-4efd-afa2-8d6589585062": {
+    "url": "db://assets/scripts/GridGroup.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "7c0c6a57-3388-43e6-a53d-49539e231943": {
+    "url": "db://assets/UserItem.prefab",
+    "value": {},
+    "versionCode": 2
+  },
+  "e8352783-a2f6-4f58-9229-7adcf0c8a8d1": {
+    "url": "db://assets/scripts/UserList.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "7bc33ff3-ce39-4c80-b5b4-00c8dc6e08cf": {
+    "url": "db://assets/UserItem.prefab",
+    "value": {},
+    "versionCode": 2
+  },
+  "12a60bb5-2618-4e58-86b4-623c2d755e25": {
+    "url": "db://assets/scripts/BetUserLIst.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "8ed21919-9eaa-4f29-8815-373a451591cc": {
+    "url": "db://assets/scripts/UsersBetList.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "458df9e4-2822-4b8d-8eea-7f9dfe6f1157": {
+    "url": "db://assets/images/check.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ff1c695a-b06a-4f14-9ced-6714a062abfa": {
+    "url": "db://assets/images/explosion.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "87122a33-19e7-4c73-bb4c-82194d3cb486": {
+    "url": "db://assets/images/pending.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "87122a33-19e7-4c73-bb4c-82194d3cb486@6c48a": {
+    "url": "db://assets/images/pending.png@6c48a",
+    "value": {
+      "depends": [
+        "87122a33-19e7-4c73-bb4c-82194d3cb486"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ff1c695a-b06a-4f14-9ced-6714a062abfa@6c48a": {
+    "url": "db://assets/images/explosion.png@6c48a",
+    "value": {
+      "depends": [
+        "ff1c695a-b06a-4f14-9ced-6714a062abfa"
+      ]
+    },
+    "versionCode": 1
+  },
+  "458df9e4-2822-4b8d-8eea-7f9dfe6f1157@6c48a": {
+    "url": "db://assets/images/check.png@6c48a",
+    "value": {
+      "depends": [
+        "458df9e4-2822-4b8d-8eea-7f9dfe6f1157"
+      ]
+    },
+    "versionCode": 1
+  },
+  "87122a33-19e7-4c73-bb4c-82194d3cb486@f9941": {
+    "url": "db://assets/images/pending.png@f9941",
+    "value": {
+      "depends": [
+        "87122a33-19e7-4c73-bb4c-82194d3cb486@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "458df9e4-2822-4b8d-8eea-7f9dfe6f1157@f9941": {
+    "url": "db://assets/images/check.png@f9941",
+    "value": {
+      "depends": [
+        "458df9e4-2822-4b8d-8eea-7f9dfe6f1157@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ff1c695a-b06a-4f14-9ced-6714a062abfa@f9941": {
+    "url": "db://assets/images/explosion.png@f9941",
+    "value": {
+      "depends": [
+        "ff1c695a-b06a-4f14-9ced-6714a062abfa@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9a6b1e0c-7bce-436b-86c4-a7f718732c36": {
+    "url": "db://assets/images/background.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9a6b1e0c-7bce-436b-86c4-a7f718732c36@6c48a": {
+    "url": "db://assets/images/background.png@6c48a",
+    "value": {
+      "depends": [
+        "9a6b1e0c-7bce-436b-86c4-a7f718732c36"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9a6b1e0c-7bce-436b-86c4-a7f718732c36@f9941": {
+    "url": "db://assets/images/background.png@f9941",
+    "value": {
+      "depends": [
+        "9a6b1e0c-7bce-436b-86c4-a7f718732c36@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8a121c2d-f24e-458e-9cad-4374946617b2": {
+    "url": "db://assets/images/border.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8a121c2d-f24e-458e-9cad-4374946617b2@6c48a": {
+    "url": "db://assets/images/border.png@6c48a",
+    "value": {
+      "depends": [
+        "8a121c2d-f24e-458e-9cad-4374946617b2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8a121c2d-f24e-458e-9cad-4374946617b2@f9941": {
+    "url": "db://assets/images/border.png@f9941",
+    "value": {
+      "depends": [
+        "8a121c2d-f24e-458e-9cad-4374946617b2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c1831eb1-6817-4dca-a00b-d38be465881e": {
+    "url": "db://assets/scripts/BetPanel.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "5567416a-ec28-4ebd-b14d-45dd7e86b0d8": {
+    "url": "db://assets/scripts/SocketManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "274abb1e-db6b-470e-bf27-0b5dfd0db79b": {
+    "url": "db://assets/scripts/UserBalance.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "f8d5c34a-527b-4f83-8604-1870183fe47d": {
+    "url": "db://assets/images/rocket_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f8d5c34a-527b-4f83-8604-1870183fe47d@6c48a": {
+    "url": "db://assets/images/rocket_2.png@6c48a",
+    "value": {
+      "depends": [
+        "f8d5c34a-527b-4f83-8604-1870183fe47d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f8d5c34a-527b-4f83-8604-1870183fe47d@f9941": {
+    "url": "db://assets/images/rocket_2.png@f9941",
+    "value": {
+      "depends": [
+        "f8d5c34a-527b-4f83-8604-1870183fe47d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "de5bb1f0-4cbf-4ca8-9ef3-3459ea4e7472": {
+    "url": "db://assets/images/fire3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "de5bb1f0-4cbf-4ca8-9ef3-3459ea4e7472@6c48a": {
+    "url": "db://assets/images/fire3.png@6c48a",
+    "value": {
+      "depends": [
+        "de5bb1f0-4cbf-4ca8-9ef3-3459ea4e7472"
+      ]
+    },
+    "versionCode": 1
+  },
+  "de5bb1f0-4cbf-4ca8-9ef3-3459ea4e7472@f9941": {
+    "url": "db://assets/images/fire3.png@f9941",
+    "value": {
+      "depends": [
+        "de5bb1f0-4cbf-4ca8-9ef3-3459ea4e7472@6c48a"
+      ]
+    },
+    "versionCode": 1
+  }
+}
